@@ -1,0 +1,1613 @@
+﻿// ===== File: TreasuryApp.Data\obj\TreasuryApp.Data.csproj.nuget.dgspec.json =====
+
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj",
+        "projectName": "TreasuryApp.Core",
+        "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj",
+        "packagesPath": "C:\\Users\\EGYPT_LAPTOP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\EGYPT_LAPTOP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.3.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj",
+        "projectName": "TreasuryApp.Data",
+        "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj",
+        "packagesPath": "C:\\Users\\EGYPT_LAPTOP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\EGYPT_LAPTOP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj": {
+                "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\Services\ApprovalService.cs =====
+
+using System.Threading.Tasks;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Data;
+using TreasuryApp.Core.Models;
+using TreasuryApp.Core.Models; // Added using directive for TransactionStatus
+
+namespace TreasuryApp.Data.Services
+{
+    public class ApprovalService : IApprovalService
+    {
+        private readonly TreasuryDbContext _db;
+
+        public ApprovalService(TreasuryDbContext db)
+        {
+            _db = db;
+        }
+
+        public async Task<bool> ApproveAsync(int entityId)
+        {
+            // Example: Approve a transaction
+            var transaction = await _db.Transactions.FindAsync(entityId);
+            if (transaction == null || transaction.Status != TransactionStatus.Pending)
+                return false;
+            transaction.Status = TransactionStatus.Approved;
+            _db.Transactions.Update(transaction);
+            await _db.SaveChangesAsync();
+            return true;
+        }
+
+        public async Task<bool> RejectAsync(int entityId)
+        {
+            var transaction = await _db.Transactions.FindAsync(entityId);
+            if (transaction == null || transaction.Status != TransactionStatus.Pending)
+                return false;
+            transaction.Status = TransactionStatus.Rejected;
+            _db.Transactions.Update(transaction);
+            await _db.SaveChangesAsync();
+            return true;
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\Services\BankAccountService.cs =====
+
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+using TreasuryApp.Core.DTOs; 
+using TreasuryApp.Core.Services;
+using TreasuryApp.Data;
+using TreasuryApp.Core.Models;
+namespace TreasuryApp.Data.Services
+{
+    public class BankAccountService : TreasuryApp.Core.Services.IBankAccountService
+    {
+        private readonly TreasuryDbContext _db;
+
+        public BankAccountService(TreasuryDbContext db)
+        {
+            _db = db;
+        }
+
+        public async Task<IEnumerable<BankAccountDto>> GetAllAsync()
+        {
+            var accounts = await _db.BankAccounts.Include(b => b.Currency).ToListAsync();
+            return accounts.Select(a => new BankAccountDto
+            {
+                BankAccountId = a.BankAccountId,
+                BankName = a.BankName,
+                AccountNumber = a.AccountNumber,
+                CurrencyId = a.CurrencyId,
+                CurrencyCode = a.Currency?.Code
+            });
+        }
+
+        public async Task<BankAccountDto> GetByIdAsync(int bankAccountId)
+        {
+            var account = await _db.BankAccounts.Include(b => b.Currency).FirstOrDefaultAsync(b => b.BankAccountId == bankAccountId);
+            if (account == null) return null;
+            return new BankAccountDto
+            {
+                BankAccountId = account.BankAccountId,
+                BankName = account.BankName,
+                AccountNumber = account.AccountNumber,
+                CurrencyId = account.CurrencyId,
+                CurrencyCode = account.Currency?.Code
+            };
+        }
+
+        public async Task<BankAccountDto> CreateAsync(CreateBankAccountDto dto)
+        {
+            var account = new BankAccount
+            {
+                BankName = dto.BankName,
+                AccountNumber = dto.AccountNumber,
+                CurrencyId = dto.CurrencyId
+            };
+            await _db.BankAccounts.AddAsync(account);
+            await _db.SaveChangesAsync();
+            return new BankAccountDto
+            {
+                BankAccountId = account.BankAccountId,
+                BankName = account.BankName,
+                AccountNumber = account.AccountNumber,
+                CurrencyId = account.CurrencyId
+            };
+        }
+
+        public async Task<BankAccountDto> UpdateAsync(int id, UpdateBankAccountDto dto)
+        {
+            var account = await _db.BankAccounts.FindAsync(id);
+            if (account == null) return null;
+            account.BankName = dto.BankName;
+            account.AccountNumber = dto.Number;
+            account.CurrencyId = _db.Currencies.FirstOrDefault(c => c.Code == dto.Currency)?.CurrencyId ?? account.CurrencyId;
+            // Optionally update InitialBalance or other fields
+            await _db.SaveChangesAsync();
+            return new BankAccountDto
+            {
+                BankAccountId = account.BankAccountId,
+                BankName = account.BankName,
+                AccountNumber = account.AccountNumber,
+                CurrencyId = account.CurrencyId
+            };
+        }
+
+        public async Task<bool> DeleteAsync(int id)
+        {
+            var account = await _db.BankAccounts.FindAsync(id);
+            if (account == null) return false;
+            _db.BankAccounts.Remove(account);
+            await _db.SaveChangesAsync();
+            return true;
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\Services\ReconciliationService.cs =====
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text.RegularExpressions;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Data.Services
+{
+    /// <summary>
+    /// Service for reconciling bank statement rows with transactions using fuzzy matching.
+    /// </summary>
+    public class ReconciliationService
+    {
+        public class BankStatementRow
+        {
+            public DateTime Date { get; set; }
+            public decimal Amount { get; set; }
+            public string Reference { get; set; }
+        }
+
+        public class MatchResult
+        {
+            public BankStatementRow StatementRow { get; set; }
+            public Transaction Transaction { get; set; }
+            public double Confidence { get; set; }
+            public string MatchType { get; set; }
+        }
+
+        /// <summary>
+        /// Attempts to match bank statement rows to transactions using fuzzy logic.
+        /// </summary>
+        public List<MatchResult> Reconcile(IEnumerable<BankStatementRow> statementRows, IEnumerable<Transaction> transactions)
+        {
+            var results = new List<MatchResult>();
+            foreach (var row in statementRows)
+            {
+                // 1. Exact amount match
+                var exact = transactions.Where(t => t.Amount == row.Amount).ToList();
+                var best = exact.FirstOrDefault(t => t.Date.Date == row.Date.Date);
+                if (best != null)
+                {
+                    results.Add(new MatchResult { StatementRow = row, Transaction = best, Confidence = 1.0, MatchType = "Exact Amount & Date" });
+                    continue;
+                }
+                // 2. Amount match + date within ±3 days
+                best = exact.FirstOrDefault(t => Math.Abs((t.Date - row.Date).TotalDays) <= 3);
+                if (best != null)
+                {
+                    results.Add(new MatchResult { StatementRow = row, Transaction = best, Confidence = 0.8, MatchType = "Amount & Date ±3d" });
+                    continue;
+                }
+                // 3. Fuzzy reference text match
+                var normRef = Normalize(row.Reference);
+                var fuzzy = transactions
+                    .Select(t => new { t, Score = FuzzyScore(normRef, Normalize(t.Description)) })
+                    .Where(x => x.Score > 0.7)
+                    .OrderByDescending(x => x.Score)
+                    .FirstOrDefault();
+                if (fuzzy != null)
+                {
+                    results.Add(new MatchResult { StatementRow = row, Transaction = fuzzy.t, Confidence = fuzzy.Score, MatchType = "Reference Fuzzy" });
+                    continue;
+                }
+                // No match
+                results.Add(new MatchResult { StatementRow = row, Transaction = null, Confidence = 0.0, MatchType = "No Match" });
+            }
+            return results;
+        }
+
+        private string Normalize(string text)
+        {
+            if (string.IsNullOrWhiteSpace(text)) return "";
+            text = text.ToLowerInvariant();
+            text = Regex.Replace(text, "[^a-z0-9]", "");
+            return text;
+        }
+
+        // Simple fuzzy score: normalized Levenshtein similarity
+        private double FuzzyScore(string a, string b)
+        {
+            if (string.IsNullOrEmpty(a) || string.IsNullOrEmpty(b)) return 0.0;
+            int dist = Levenshtein(a, b);
+            int maxLen = Math.Max(a.Length, b.Length);
+            return maxLen == 0 ? 1.0 : 1.0 - (double)dist / maxLen;
+        }
+
+        // Levenshtein distance
+        private int Levenshtein(string a, string b)
+        {
+            var dp = new int[a.Length + 1, b.Length + 1];
+            for (int i = 0; i <= a.Length; i++) dp[i, 0] = i;
+            for (int j = 0; j <= b.Length; j++) dp[0, j] = j;
+            for (int i = 1; i <= a.Length; i++)
+                for (int j = 1; j <= b.Length; j++)
+                    dp[i, j] = Math.Min(
+                        Math.Min(dp[i - 1, j] + 1, dp[i, j - 1] + 1),
+                        dp[i - 1, j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1)
+                    );
+            return dp[a.Length, b.Length];
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\Services\ReportService.cs =====
+
+using System.Threading.Tasks;
+using TreasuryApp.Core.DTOs;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Data;
+using System.Linq;
+using Microsoft.EntityFrameworkCore;
+using TreasuryApp.Core.Models;
+using TreasuryApp.Core.Models; // Added using directive for TransactionStatus
+
+namespace TreasuryApp.Data.Services
+{
+    public class ReportService : IReportService
+    {
+        private readonly TreasuryDbContext _db;
+
+        public ReportService(TreasuryDbContext db)
+        {
+            _db = db;
+        }
+
+        public async Task<ReportDto> GenerateFinancialReportAsync(ReportQueryDto query)
+        {
+            // Example: Sum of approved transactions in date range
+            var transactions = _db.Transactions
+                .Where(t => t.Status == TransactionStatus.Approved);
+
+            if (query.FromDate.HasValue)
+                transactions = transactions.Where(t => t.Date >= query.FromDate.Value);
+            if (query.ToDate.HasValue)
+                transactions = transactions.Where(t => t.Date <= query.ToDate.Value);
+
+            var total = await transactions.SumAsync(t => t.Amount);
+
+            return new ReportDto
+            {
+                Title = "Financial Report",
+                TotalAmount = total
+            };
+        }
+
+        public async Task<ReportDto> GenerateTransactionReportAsync(TransactionQueryDto query)
+        {
+            var transactions = _db.Transactions.AsQueryable();
+
+            if (query.Type.HasValue)
+                transactions = transactions.Where(t => t.Type == query.Type.Value);
+            if (query.Status.HasValue)
+                transactions = transactions.Where(t => t.Status == query.Status.Value);
+            if (query.FromDate.HasValue)
+                transactions = transactions.Where(t => t.Date >= query.FromDate.Value);
+            if (query.ToDate.HasValue)
+                transactions = transactions.Where(t => t.Date <= query.ToDate.Value);
+
+            var count = await transactions.CountAsync();
+            var total = await transactions.SumAsync(t => t.Amount);
+
+            return new ReportDto
+            {
+                Title = "Transaction Report",
+                TotalAmount = total,
+                TransactionCount = count
+            };
+        }
+
+        public async Task<IEnumerable<TransactionDto>> GetTransactionsAsync(DateTime from, DateTime to)
+        {
+            var transactions = await _db.Transactions
+                .Where(t => t.Date >= from && t.Date <= to)
+                .Include(t => t.BankAccount)
+                .Include(t => t.Safe)
+                .ToListAsync();
+            return transactions.Select(t => new TransactionDto
+            {
+                TransactionId = t.TransactionId,
+                Amount = t.Amount,
+                Type = t.Type,
+                Status = t.Status,
+                Description = t.Description,
+                // Add other properties as needed
+            });
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\Services\SafeService.cs =====
+
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+using TreasuryApp.Core.DTOs;
+using TreasuryApp.Core.Models;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Data;
+
+namespace TreasuryApp.Data.Services
+{
+    public class SafeService : ISafeService
+    {
+        private readonly TreasuryDbContext _db;
+
+        public SafeService(TreasuryDbContext db)
+        {
+            _db = db;
+        }
+
+        public async Task<IEnumerable<SafeDto>> GetAllAsync()
+        {
+            var safes = await _db.Safes.ToListAsync();
+            return safes.Select(s => new SafeDto
+            {
+                SafeId = s.SafeId,
+                Name = s.Name,
+                Location = s.Location
+            });
+        }
+
+        public async Task<SafeDto> GetByIdAsync(int safeId)
+        {
+            var safe = await _db.Safes.FindAsync(safeId);
+            if (safe == null) return null;
+            return new SafeDto
+            {
+                SafeId = safe.SafeId,
+                Name = safe.Name,
+                Location = safe.Location
+            };
+        }
+
+        public async Task<SafeDto> CreateAsync(CreateSafeDto dto)
+        {
+            var safe = new Safe
+            {
+                Name = dto.Name,
+                Location = dto.Location
+            };
+            await _db.Safes.AddAsync(safe);
+            await _db.SaveChangesAsync();
+            return new SafeDto
+            {
+                SafeId = safe.SafeId,
+                Name = safe.Name,
+                Location = safe.Location
+            };
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\Services\TransactionService.cs =====
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+using TreasuryApp.Core.Models;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Core.DTOs;
+using TreasuryApp.Data;
+
+namespace TreasuryApp.Data.Services
+{
+    /// <summary>
+    /// Implementation of ITransactionService using EF Core.
+    /// </summary>
+    public class TransactionService : ITransactionService
+    {
+        private readonly TreasuryDbContext _db;
+
+        public TransactionService(TreasuryDbContext db)
+        {
+            _db = db;
+        }
+
+        public async Task<TransactionDto> CreateTransactionAsync(CreateTransactionDto dto)
+        {
+            using var tx = await _db.Database.BeginTransactionAsync();
+
+            var transaction = new Transaction
+            {
+                Date = dto.Date,
+                Amount = dto.Amount,
+                Type = dto.Type,
+                Status = TransactionStatus.Pending,
+                SafeId = dto.SafeId,
+                BankAccountId = dto.BankAccountId,
+                CounterpartyId = dto.CounterpartyId,
+                CurrencyId = dto.CurrencyId
+            };
+
+            await _db.Transactions.AddAsync(transaction);
+
+            // Update balances
+            if (dto.BankAccountId.HasValue)
+            {
+                var account = await _db.BankAccounts.FindAsync(dto.BankAccountId.Value);
+                if (account != null)
+                {
+                    account.Balance += (dto.Type == TransactionType.Receipt ? dto.Amount : -dto.Amount);
+                    _db.BankAccounts.Update(account);
+                }
+            }
+            if (dto.SafeId.HasValue)
+            {
+                var safe = await _db.Safes.FindAsync(dto.SafeId.Value);
+                if (safe != null)
+                {
+                    safe.Balance += (dto.Type == TransactionType.Receipt ? dto.Amount : -dto.Amount);
+                    _db.Safes.Update(safe);
+                }
+            }
+
+            // Audit log
+            var audit = new AuditLog
+            {
+                Timestamp = DateTime.UtcNow,
+                UserName = dto.CreatedBy,
+                Action = $"Created transaction {dto.Type} for {dto.Amount}",
+                Transaction = transaction
+            };
+            await _db.AuditLogs.AddAsync(audit);
+
+            await _db.SaveChangesAsync();
+            await tx.CommitAsync();
+
+            return new TransactionDto
+            {
+                TransactionId = transaction.TransactionId,
+                Amount = transaction.Amount,
+                Type = transaction.Type,
+                Status = transaction.Status,
+                Date = transaction.Date
+            };
+        }
+
+        public async Task<TransactionDto> GetByIdAsync(int transactionId)
+        {
+            var transaction = await _db.Transactions
+                .Include(t => t.Counterparty)
+                .Include(t => t.Currency)
+                .FirstOrDefaultAsync(t => t.TransactionId == transactionId);
+
+            if (transaction == null) return null;
+
+            return new TransactionDto
+            {
+                TransactionId = transaction.TransactionId,
+                Amount = transaction.Amount,
+                Type = transaction.Type,
+                Status = transaction.Status,
+                Date = transaction.Date
+            };
+        }
+
+        public async Task<IEnumerable<TransactionDto>> QueryAsync(TransactionQueryDto query)
+        {
+            var q = _db.Transactions.AsQueryable();
+
+            if (query.Type.HasValue)
+                q = q.Where(t => t.Type == query.Type.Value);
+            if (query.Status.HasValue)
+                q = q.Where(t => t.Status == query.Status.Value);
+            if (query.FromDate.HasValue)
+                q = q.Where(t => t.Date >= query.FromDate.Value);
+            if (query.ToDate.HasValue)
+                q = q.Where(t => t.Date <= query.ToDate.Value);
+
+            var list = await q.ToListAsync();
+            return list.Select(t => new TransactionDto
+            {
+                TransactionId = t.TransactionId,
+                Amount = t.Amount,
+                Type = t.Type,
+                Status = t.Status,
+                Date = t.Date
+            });
+        }
+
+        public async Task<bool> ApproveAsync(int transactionId)
+        {
+            var transaction = await _db.Transactions.FindAsync(transactionId);
+            if (transaction == null || transaction.Status != TransactionStatus.Pending)
+                return false;
+
+            transaction.Status = TransactionStatus.Approved;
+            _db.Transactions.Update(transaction);
+
+            var audit = new AuditLog
+            {
+                Timestamp = DateTime.UtcNow,
+                UserName = "system",
+                Action = $"Approved transaction {transactionId}",
+                TransactionId = transactionId
+            };
+            await _db.AuditLogs.AddAsync(audit);
+
+            await _db.SaveChangesAsync();
+            return true;
+        }
+
+        public async Task<bool> RejectAsync(int transactionId)
+        {
+            var transaction = await _db.Transactions.FindAsync(transactionId);
+            if (transaction == null || transaction.Status != TransactionStatus.Pending)
+                return false;
+
+            transaction.Status = TransactionStatus.Rejected;
+            _db.Transactions.Update(transaction);
+
+            var audit = new AuditLog
+            {
+                Timestamp = DateTime.UtcNow,
+                UserName = "system",
+                Action = $"Rejected transaction {transactionId}",
+                TransactionId = transactionId
+            };
+            await _db.AuditLogs.AddAsync(audit);
+
+            await _db.SaveChangesAsync();
+            return true;
+        }
+
+        public async Task<TransactionDto> CreateTransferAsync(CreateTransferDto dto)
+        {
+            using var tx = await _db.Database.BeginTransactionAsync();
+
+            // Debit source
+            var sourceAccount = await _db.BankAccounts.FindAsync(dto.SourceBankAccountId);
+            var targetAccount = await _db.BankAccounts.FindAsync(dto.TargetBankAccountId);
+
+            if (sourceAccount == null || targetAccount == null)
+                throw new Exception("Source or target account not found.");
+
+            if (sourceAccount.Balance < dto.Amount)
+                throw new Exception("Insufficient funds.");
+
+            sourceAccount.Balance -= dto.Amount;
+            targetAccount.Balance += dto.Amount;
+
+            _db.BankAccounts.Update(sourceAccount);
+            _db.BankAccounts.Update(targetAccount);
+
+            var transaction = new Transaction
+            {
+                Date = dto.Date,
+                Amount = dto.Amount,
+                Type = TransactionType.Transfer,
+                Status = TransactionStatus.Pending,
+                BankAccountId = dto.SourceBankAccountId,
+                CurrencyId = dto.CurrencyId,
+                CounterpartyId = dto.CounterpartyId
+            };
+            await _db.Transactions.AddAsync(transaction);
+
+            var audit = new AuditLog
+            {
+                Timestamp = DateTime.UtcNow,
+                UserName = dto.CreatedBy,
+                Action = $"Transfer {dto.Amount} from {dto.SourceBankAccountId} to {dto.TargetBankAccountId}",
+                Transaction = transaction
+            };
+            await _db.AuditLogs.AddAsync(audit);
+
+            await _db.SaveChangesAsync();
+            await tx.CommitAsync();
+
+            return new TransactionDto
+            {
+                TransactionId = transaction.TransactionId,
+                Amount = transaction.Amount,
+                Type = transaction.Type,
+                Status = transaction.Status,
+                Date = transaction.Date
+            };
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\ApprovalController.cs =====
+
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using TreasuryApp.Core.Services;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/approval")]
+    [Authorize(Roles = "Manager")]
+    public class ApprovalController : ControllerBase
+    {
+        private readonly IApprovalService _approvalService;
+
+        public ApprovalController(IApprovalService approvalService)
+        {
+            _approvalService = approvalService;
+        }
+
+        [HttpPost("{id:int}/approve")]
+        public async Task<IActionResult> Approve(int id)
+        {
+            var success = await _approvalService.ApproveAsync(id);
+            if (!success) return BadRequest(new { message = "Cannot approve entity." });
+            return Ok(new { message = "Entity approved." });
+        }
+
+        [HttpPost("{id:int}/reject")]
+        public async Task<IActionResult> Reject(int id)
+        {
+            var success = await _approvalService.RejectAsync(id);
+            if (!success) return BadRequest(new { message = "Cannot reject entity." });
+            return Ok(new { message = "Entity rejected." });
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\AttachmentsController.cs =====
+
+using System;
+using System.IO;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.StaticFiles;
+using Microsoft.EntityFrameworkCore;
+using TreasuryApp.Data;
+using TreasuryApp.Core.Models;
+using TreasuryApp.Core.DTOs;
+using TreasuryApp.Server.Services;
+using Microsoft.AspNetCore.Http;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/attachments")]
+    [Authorize]
+    public class AttachmentsController : ControllerBase
+    {
+        private readonly TreasuryDbContext _db;
+        private readonly FileStorageService _fileStorage;
+
+        public AttachmentsController(TreasuryDbContext db, FileStorageService fileStorage)
+        {
+            _db = db;
+            _fileStorage = fileStorage;
+        }
+
+        // POST /api/attachments/upload
+        [HttpPost("upload")]
+        [RequestSizeLimit(10_000_000)] // 10 MB
+        public async Task<ActionResult<AttachmentDto>> Upload([FromForm] IFormFile file, [FromForm] int transactionId)
+        {
+            if (file == null || file.Length == 0)
+                return BadRequest("No file uploaded.");
+
+            var allowedMimeTypes = new[] { "application/pdf", "image/jpeg", "image/png" };
+            if (!allowedMimeTypes.Contains(file.ContentType))
+                return BadRequest("Invalid file type.");
+
+            var transaction = await _db.Transactions.FindAsync(transactionId);
+            if (transaction == null)
+                return BadRequest("Transaction not found.");
+
+            var saveResult = await _fileStorage.SaveFileAsync(file);
+
+            var attachment = new Attachment
+            {
+                FileName = file.FileName,
+                FilePath = saveResult.Url,
+                UploadedAt = DateTime.UtcNow,
+                TransactionId = transactionId
+            };
+
+            await _db.Attachments.AddAsync(attachment);
+            await _db.SaveChangesAsync();
+
+            var dto = new AttachmentDto
+            {
+                AttachmentId = attachment.AttachmentId,
+                FileName = attachment.FileName,
+                Url = saveResult.Url,
+                UploadedAt = attachment.UploadedAt
+            };
+
+            return Ok(dto);
+        }
+
+        // GET /api/attachments/{id}/download
+        [HttpGet("{id:int}/download")]
+        public async Task<IActionResult> Download(int id)
+        {
+            var attachment = await _db.Attachments.FindAsync(id);
+            if (attachment == null)
+                return NotFound();
+
+            var filePath = _fileStorage.MapPath(attachment.FilePath);
+            if (!System.IO.File.Exists(filePath))
+                return NotFound();
+
+            var provider = new FileExtensionContentTypeProvider();
+            if (!provider.TryGetContentType(filePath, out var contentType))
+                contentType = "application/octet-stream";
+
+            var stream = new FileStream(filePath, FileMode.Open, FileAccess.Read, FileShare.Read);
+            return File(stream, contentType, attachment.FileName);
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\AuthController.cs =====
+
+using System;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
+using TreasuryApp.Data.Identity;
+using TreasuryApp.Server.DTOs.Auth;
+using TreasuryApp.Server.Services;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/auth")]
+    public class AuthController : ControllerBase
+    {
+        private readonly UserManager<ApplicationUser> _userManager;
+        private readonly SignInManager<ApplicationUser> _signInManager;
+        private readonly ITokenService _tokenService;
+
+        public AuthController(
+            UserManager<ApplicationUser> userManager,
+            SignInManager<ApplicationUser> signInManager,
+            ITokenService tokenService)
+        {
+            _userManager = userManager;
+            _signInManager = signInManager;
+            _tokenService = tokenService;
+        }
+
+        [HttpPost("register")]
+        public async Task<IActionResult> Register([FromBody] RegisterRequestDto dto)
+        {
+            if (!ModelState.IsValid)
+                return BadRequest(ModelState);
+
+            var user = new ApplicationUser
+            {
+                UserName = dto.Username,
+                Email = dto.Email,
+                FullName = dto.FullName,
+                Branch = dto.Branch
+            };
+
+            var result = await _userManager.CreateAsync(user, dto.Password);
+            if (!result.Succeeded)
+                return BadRequest(result.Errors);
+
+            if (!string.IsNullOrWhiteSpace(dto.Role))
+            {
+                await _userManager.AddToRoleAsync(user, dto.Role);
+            }
+
+            return Ok(new { message = "User registered successfully." });
+        }
+
+        [HttpPost("login")]
+        public async Task<IActionResult> Login([FromBody] LoginRequestDto dto)
+        {
+            if (!ModelState.IsValid)
+                return BadRequest(ModelState);
+
+            var user = await _userManager.FindByNameAsync(dto.Username);
+            if (user == null)
+                return Unauthorized(new { message = "Invalid credentials." });
+
+            var result = await _signInManager.CheckPasswordSignInAsync(user, dto.Password, false);
+            if (!result.Succeeded)
+                return Unauthorized(new { message = "Invalid credentials." });
+
+            var roles = await _userManager.GetRolesAsync(user);
+            var token = _tokenService.CreateToken(user, roles);
+
+            var expiryMinutes = int.TryParse(HttpContext.RequestServices
+                .GetService(typeof(Microsoft.Extensions.Configuration.IConfiguration))?
+                .GetType()
+                .GetProperty("Item")?
+                .GetValue(HttpContext.RequestServices.GetService(typeof(Microsoft.Extensions.Configuration.IConfiguration)), new object[] { "Jwt:TokenLifetimeMinutes" })?.ToString(), out var minutes)
+                ? minutes : 60;
+
+            var response = new LoginResponseDto
+            {
+                Token = token,
+                Roles = roles.ToList(),
+                ExpiresIn = expiryMinutes * 60,
+                Username = user.UserName,
+                FullName = user.FullName,
+                Branch = user.Branch
+            };
+
+            return Ok(response);
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\BankAccountsController.cs =====
+
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Core.DTOs;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/bankaccounts")]
+    [Authorize]
+    public class BankAccountsController : ControllerBase
+    {
+        private readonly IBankAccountService _bankAccountService;
+
+        public BankAccountsController(IBankAccountService bankAccountService)
+        {
+            _bankAccountService = bankAccountService;
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> GetAll()
+        {
+            var accounts = await _bankAccountService.GetAllAsync();
+            return Ok(accounts);
+        }
+
+        [HttpGet("{id:int}")]
+        public async Task<IActionResult> GetById(int id)
+        {
+            var account = await _bankAccountService.GetByIdAsync(id);
+            if (account == null) return NotFound();
+            return Ok(account);
+        }
+
+        [HttpPost]
+        [Authorize(Roles = "Manager")]
+        public async Task<IActionResult> Create([FromBody] CreateBankAccountDto dto)
+        {
+            if (!ModelState.IsValid) return BadRequest(ModelState);
+            var account = await _bankAccountService.CreateAsync(dto);
+            return CreatedAtAction(nameof(GetById), new { id = account.BankAccountId }, account);
+        }
+
+        [HttpPut("{id:int}")]
+        [Authorize(Roles = "Manager")]
+        public async Task<IActionResult> Update(int id, [FromBody] UpdateBankAccountDto dto)
+        {
+            if (!ModelState.IsValid) return BadRequest(ModelState);
+            var updated = await _bankAccountService.UpdateAsync(id, dto);
+            if (updated == null) return NotFound();
+            return Ok(updated);
+        }
+
+        [HttpDelete("{id:int}")]
+        [Authorize(Roles = "Manager")]
+        public async Task<IActionResult> Delete(int id)
+        {
+            var deleted = await _bankAccountService.DeleteAsync(id);
+            if (!deleted) return NotFound();
+            return NoContent();
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\DashboardController.cs =====
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using TreasuryApp.Data;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/dashboard")]
+    [Authorize]
+    public class DashboardController : ControllerBase
+    {
+        private readonly TreasuryDbContext _db;
+        public DashboardController(TreasuryDbContext db)
+        {
+            _db = db;
+        }
+
+        // GET /api/dashboard/balances
+        [HttpGet("balances")]
+        public async Task<IActionResult> GetBalances()
+        {
+            var safeBalances = await _db.Safes
+                .GroupBy(s => new { s.CurrencyId, s.Name })
+                .Select(g => new TreasuryApp.Core.DTOs.BalanceItemDto {
+                    Type = "Safe",
+                    Name = g.Key.Name,
+                    CurrencyId = g.Key.CurrencyId,
+                    Balance = g.Sum(s => s.Balance)
+                }).ToListAsync();
+
+            var bankBalances = await _db.BankAccounts
+                .GroupBy(b => new { b.CurrencyId, b.BankName })
+                .Select(g => new TreasuryApp.Core.DTOs.BalanceItemDto {
+                    Type = "Bank",
+                    Name = g.Key.BankName,
+                    CurrencyId = g.Key.CurrencyId,
+                    Balance = g.Sum(b => b.Balance)
+                }).ToListAsync();
+
+            var result = safeBalances.Concat(bankBalances);
+            return Ok(result);
+        }
+
+        // GET /api/dashboard/cashflow?days=30
+        [HttpGet("cashflow")]
+        public async Task<IActionResult> GetCashflow([FromQuery] int days = 30)
+        {
+            var fromDate = DateTime.Today.AddDays(-days);
+            var cashflow = await _db.Transactions
+                .Where(t => t.Date >= fromDate)
+                .GroupBy(t => t.Date.Date)
+                .Select(g => new TreasuryApp.Core.DTOs.CashflowItemDto {
+                    Date = g.Key,
+                    Inflow = g.Where(t => t.Amount > 0).Sum(t => t.Amount),
+                    Outflow = g.Where(t => t.Amount < 0).Sum(t => t.Amount)
+                })
+                .OrderBy(x => x.Date)
+                .ToListAsync();
+            return Ok(cashflow);
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\ImportController.cs =====
+
+using System.Collections.Generic;
+using System.IO;
+using System.Threading.Tasks;
+using CsvHelper;
+using CsvHelper.Configuration;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using OfficeOpenXml;
+using TreasuryApp.Core.DTOs;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/imports")]
+    [Authorize(Roles = "Manager")]
+    public class ImportController : ControllerBase
+    {
+        [HttpPost("transactions")]
+        public async Task<IActionResult> ImportTransactions(IFormFile file)
+        {
+            if (file == null || file.Length == 0)
+                return BadRequest("No file uploaded.");
+
+            var preview = new ImportPreviewDto();
+            var transactions = new List<CreateTransactionDto>();
+            var errors = new List<string>();
+            var warnings = new List<string>();
+
+            if (file.FileName.EndsWith(".csv"))
+            {
+                using var reader = new StreamReader(file.OpenReadStream());
+                using var csv = new CsvReader(reader, new CsvConfiguration(System.Globalization.CultureInfo.InvariantCulture));
+                try
+                {
+                    var rows = csv.GetRecords<CreateTransactionDto>();
+                    foreach (var row in rows)
+                    {
+                        // Validate row (example: required fields)
+                        if (string.IsNullOrWhiteSpace(row.Description))
+                            errors.Add($"Missing Description in row: {row}");
+                        // Add more validation as needed
+                        transactions.Add(row);
+                    }
+                }
+                catch (System.Exception ex)
+                {
+                    errors.Add($"CSV parse error: {ex.Message}");
+                }
+            }
+            else if (file.FileName.EndsWith(".xlsx"))
+            {
+                using var stream = file.OpenReadStream();
+                using var package = new ExcelPackage(stream);
+                var worksheet = package.Workbook.Worksheets[0];
+                int rowCount = worksheet.Dimension.Rows;
+                for (int row = 2; row <= rowCount; row++)
+                {
+                    var dto = new CreateTransactionDto
+                    {
+                        Description = worksheet.Cells[row, 1].Text,
+                        Amount = decimal.TryParse(worksheet.Cells[row, 2].Text, out var amt) ? amt : 0,
+                        // Add other fields as needed
+                    };
+                    if (string.IsNullOrWhiteSpace(dto.Description))
+                        errors.Add($"Missing Description in row {row}");
+                    transactions.Add(dto);
+                }
+            }
+            else
+            {
+                return BadRequest("Unsupported file type.");
+            }
+
+            preview.Transactions = transactions;
+            preview.Errors = errors;
+            preview.Warnings = warnings;
+            return Ok(preview);
+        }
+    }
+
+    public class ImportPreviewDto
+    {
+        public List<CreateTransactionDto> Transactions { get; set; }
+        public List<string> Errors { get; set; }
+        public List<string> Warnings { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\ReportsController.cs =====
+
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Core.DTOs;
+using QuestPDF.Infrastructure;
+using QuestPDF.Fluent;
+using ClosedXML.Excel;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/reports")]
+    [Authorize(Roles = "Manager,Accountant")]
+    public class ReportsController : ControllerBase
+    {
+        private readonly IReportService _reportService;
+
+        public ReportsController(IReportService reportService)
+        {
+            _reportService = reportService;
+        }
+
+        [HttpPost("financial")]
+        public async Task<IActionResult> Financial([FromBody] ReportQueryDto query)
+        {
+            if (!ModelState.IsValid) return BadRequest(ModelState);
+            var report = await _reportService.GenerateFinancialReportAsync(query);
+            return Ok(report);
+        }
+
+        [HttpPost("transactions")]
+        public async Task<IActionResult> Transactions([FromBody] TransactionQueryDto query)
+        {
+            if (!ModelState.IsValid) return BadRequest(ModelState);
+            var report = await _reportService.GenerateTransactionReportAsync(query);
+            return Ok(report);
+        }
+         [HttpGet("export/transactions")]
+        public async Task<IActionResult> ExportTransactions([FromQuery] DateTime from, [FromQuery] DateTime to, [FromQuery] string format = "excel")
+        {
+            var transactions = await _reportService.GetTransactionsAsync(from, to);
+
+            if (format == "excel")
+            {
+                using var workbook = new XLWorkbook();
+                var ws = workbook.Worksheets.Add("Transactions");
+                ws.Cell(1, 1).Value = "Date";
+                ws.Cell(1, 2).Value = "Description";
+                ws.Cell(1, 3).Value = "Amount";
+                // Add more columns as needed
+
+                int row = 2;
+                foreach (var t in transactions)
+                {
+                    ws.Cell(row, 1).Value = t.Date;
+                    ws.Cell(row, 2).Value = t.Description;
+                    ws.Cell(row, 3).Value = t.Amount;
+                    row++;
+                }
+
+                using var stream = new MemoryStream();
+                workbook.SaveAs(stream);
+                stream.Position = 0;
+                return File(stream.ToArray(), "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "transactions.xlsx");
+            }
+            else if (format == "pdf")
+            {
+                var pdfStream = new MemoryStream();
+                var document = Document.Create(container =>
+                {
+                    container.Page(page =>
+                    {
+                        page.Margin(20);
+                        page.Content().Table(table =>
+                        {
+                            table.ColumnsDefinition(columns =>
+                            {
+                                columns.ConstantColumn(100);
+                                columns.RelativeColumn();
+                                columns.ConstantColumn(80);
+                            });
+
+                            table.Header(header =>
+                            {
+                                header.Cell().Element(CellStyle).Text("Date");
+                                header.Cell().Element(CellStyle).Text("Description");
+                                header.Cell().Element(CellStyle).Text("Amount");
+                            });
+
+                            foreach (var t in transactions)
+                            {
+                                table.Cell().Element(CellStyle).Text(t.Date.ToShortDateString());
+                                table.Cell().Element(CellStyle).Text(t.Description);
+                                table.Cell().Element(CellStyle).Text(t.Amount.ToString("F2"));
+                            }
+                        });
+                    });
+                });
+
+                document.GeneratePdf(pdfStream);
+                pdfStream.Position = 0;
+                return File(pdfStream.ToArray(), "application/pdf", "transactions.pdf");
+            }
+            else
+            {
+                return BadRequest("Invalid format.");
+            }
+        }
+
+        private IContainer CellStyle(IContainer container) => container.PaddingVertical(5).PaddingHorizontal(10);
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\SafesController.cs =====
+
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Core.DTOs;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/safes")]
+    [Authorize]
+    public class SafesController : ControllerBase
+    {
+        private readonly ISafeService _safeService;
+
+        public SafesController(ISafeService safeService)
+        {
+            _safeService = safeService;
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> GetAll()
+        {
+            var safes = await _safeService.GetAllAsync();
+            return Ok(safes);
+        }
+
+        [HttpGet("{id:int}")]
+        public async Task<IActionResult> GetById(int id)
+        {
+            var safe = await _safeService.GetByIdAsync(id);
+            if (safe == null) return NotFound();
+            return Ok(safe);
+        }
+
+        [HttpPost]
+        [Authorize(Roles = "Manager")]
+        public async Task<IActionResult> Create([FromBody] CreateSafeDto dto)
+        {
+            if (!ModelState.IsValid) return BadRequest(ModelState);
+            var safe = await _safeService.CreateAsync(dto);
+            return CreatedAtAction(nameof(GetById), new { id = safe.SafeId }, safe);
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\SetupController.cs =====
+
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Mvc;
+using TreasuryApp.Server.Services;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/setup")]
+    public class SetupController : ControllerBase
+    {
+        private readonly RolesSeeder _rolesSeeder;
+
+        public SetupController(RolesSeeder rolesSeeder)
+        {
+            _rolesSeeder = rolesSeeder;
+        }
+
+        [HttpPost("seed-roles")]
+        public async Task<IActionResult> SeedRoles()
+        {
+            await _rolesSeeder.SeedAsync();
+            return Ok(new { message = "Roles and demo admin user seeded." });
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Controllers\TransactionsController.cs =====
+
+using System;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using TreasuryApp.Core.Services;
+using TreasuryApp.Core.DTOs;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Server.Controllers
+{
+    [ApiController]
+    [Route("api/transactions")]
+    [Authorize]
+    public class TransactionsController : ControllerBase
+    {
+        private readonly ITransactionService _transactionService;
+
+        public TransactionsController(ITransactionService transactionService)
+        {
+            _transactionService = transactionService;
+        }
+
+        // GET /api/transactions?fromDate=...&toDate=...&currencyId=...&type=...&status=...&page=...&pageSize=...
+        [HttpGet]
+        public async Task<ActionResult<PagedResultDto<TransactionDto>>> GetTransactions(
+            [FromQuery] DateTime? fromDate,
+            [FromQuery] DateTime? toDate,
+            [FromQuery] int? currencyId,
+            [FromQuery] TransactionType? type,
+            [FromQuery] TransactionStatus? status,
+            [FromQuery] int page = 1,
+            [FromQuery] int pageSize = 20)
+        {
+            var query = new TransactionQueryDto
+            {
+                FromDate = fromDate,
+                ToDate = toDate,
+                CurrencyId = currencyId,
+                Type = type,
+                Status = status,
+                Page = page,
+                PageSize = pageSize
+            };
+
+            var result = await _transactionService.QueryAsync(query);
+            return Ok(result);
+        }
+
+        // GET /api/transactions/{id}
+        [HttpGet("{id:int}")]
+        public async Task<ActionResult<TransactionDto>> GetTransaction(int id)
+        {
+            var transaction = await _transactionService.GetByIdAsync(id);
+            if (transaction == null)
+                return NotFound();
+            return Ok(transaction);
+        }
+
+        // POST /api/transactions
+        [HttpPost]
+        [Authorize(Roles = "Treasurer,Accountant")]
+        public async Task<ActionResult<TransactionDto>> CreateTransaction([FromBody] CreateTransactionDto dto)
+        {
+            if (!ModelState.IsValid)
+                return BadRequest(ModelState);
+
+            var result = await _transactionService.CreateTransactionAsync(dto);
+            return CreatedAtAction(nameof(GetTransaction), new { id = result.TransactionId }, result);
+        }
+
+        // PUT /api/transactions/{id}
+        [HttpPut("{id:int}")]
+        [Authorize(Roles = "Treasurer,Accountant")]
+        public async Task<ActionResult<TransactionDto>> UpdateTransaction(int id, [FromBody] UpdateTransactionDto dto)
+        {
+            if (!ModelState.IsValid)
+                return BadRequest(ModelState);
+
+            var transaction = await _transactionService.GetByIdAsync(id);
+            if (transaction == null)
+                return NotFound();
+
+            // Implement update logic in service if needed
+            // For now, return NotImplemented
+            return StatusCode(501, "Update not implemented.");
+        }
+
+        // POST /api/transactions/{id}/approve
+        [HttpPost("{id:int}/approve")]
+        [Authorize(Roles = "Manager")]
+        public async Task<IActionResult> ApproveTransaction(int id)
+        {
+            var success = await _transactionService.ApproveAsync(id);
+            if (!success)
+                return BadRequest(new { message = "Cannot approve transaction." });
+            return Ok(new { message = "Transaction approved." });
+        }
+
+        // POST /api/transactions/{id}/reject
+        [HttpPost("{id:int}/reject")]
+        [Authorize(Roles = "Manager")]
+        public async Task<IActionResult> RejectTransaction(int id)
+        {
+            var success = await _transactionService.RejectAsync(id);
+            if (!success)
+                return BadRequest(new { message = "Cannot reject transaction." });
+            return Ok(new { message = "Transaction rejected." });
+        }
+    }
+}
+
+// =======================================
+
+

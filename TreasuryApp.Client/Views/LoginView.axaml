@@ -1,0 +1,11 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="TreasuryApp.Client.Views.LoginView">
+  <StackPanel Margin="40" Spacing="12">
+    <TextBlock Text="Login" FontSize="24" HorizontalAlignment="Center"/>
+    <TextBox Watermark="Username" Text="{Binding Username, Mode=TwoWay}" />
+    <TextBox Watermark="Password" PasswordChar="●" Text="{Binding Password, Mode=TwoWay}" />
+    <Button Content="Login" Command="{Binding LoginCommand}" IsEnabled="{Binding CanLogin}" />
+    <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" />
+  </StackPanel>
+</UserControl>

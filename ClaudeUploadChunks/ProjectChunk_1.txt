@@ -1,0 +1,575 @@
+﻿// ===== File: ceateinfo.cs =====
+
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // ✅ Set your project directory here
+        string projectDirectory = @"C:\Path\To\Your\Project";
+        string outputFile = Path.Combine(projectDirectory, "AllProjectCode.txt");
+
+        // Collect extensions you want to include
+        string[] extensions = { ".cs", ".cshtml", ".razor", ".config", ".json" };
+
+        var sb = new StringBuilder();
+
+        foreach (string file in Directory.GetFiles(projectDirectory, "*.*", SearchOption.AllDirectories)
+                                         .Where(f => extensions.Contains(Path.GetExtension(f).ToLower())))
+        {
+            sb.AppendLine($"// ===== File: {file.Replace(projectDirectory, "").TrimStart('\\')} =====");
+            sb.AppendLine(File.ReadAllText(file));
+            sb.AppendLine(Environment.NewLine + "// =======================================" + Environment.NewLine);
+        }
+
+        File.WriteAllText(outputFile, sb.ToString(), Encoding.UTF8);
+
+        Console.WriteLine($"✅ All project code collected into: {outputFile}");
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\App.axaml.cs =====
+
+using Avalonia;
+using Avalonia.Controls.ApplicationLifetimes;
+using Avalonia.Data.Core;
+using Avalonia.Data.Core.Plugins;
+using System.Linq;
+using Avalonia.Markup.Xaml;
+using TreasuryApp.Client.ViewModels;
+using TreasuryApp.Client.Views;
+using System;
+
+namespace TreasuryApp.Client;
+
+public partial class App : Application
+{
+    public static IServiceProvider ServiceProvider { get; set; }
+
+    public override void Initialize()
+    {
+        AvaloniaXamlLoader.Load(this);
+    }
+
+    public override void OnFrameworkInitializationCompleted()
+    {
+        if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
+        {
+            // Avoid duplicate validations from both Avalonia and the CommunityToolkit. 
+            // More info: https://docs.avaloniaui.net/docs/guides/development-guides/data-validation#manage-validationplugins
+            DisableAvaloniaDataAnnotationValidation();
+            desktop.MainWindow = new MainWindow
+            {
+                DataContext = new MainWindowViewModel(),
+            };
+        }
+
+        base.OnFrameworkInitializationCompleted();
+    }
+
+    private void DisableAvaloniaDataAnnotationValidation()
+    {
+        // Get an array of plugins to remove
+        var dataValidationPluginsToRemove =
+            BindingPlugins.DataValidators.OfType<DataAnnotationsValidationPlugin>().ToArray();
+
+        // remove each entry found
+        foreach (var plugin in dataValidationPluginsToRemove)
+        {
+            BindingPlugins.DataValidators.Remove(plugin);
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Program.cs =====
+
+using System;
+using Avalonia;
+using Avalonia.Controls.ApplicationLifetimes;
+using Avalonia.ReactiveUI;
+using Microsoft.Extensions.DependencyInjection;
+using TreasuryApp.Client.ViewModels;
+using TreasuryApp.Client.Services;
+using Avalonia.Markup.Xaml.Styling;
+using Avalonia.Controls;
+using Microsoft.Extensions.Hosting;
+
+namespace TreasuryApp.Client
+{
+    internal class Program
+    {
+        // Entry point
+        [STAThread]
+        public static void Main(string[] args)
+        {
+            var builder = BuildAvaloniaApp();
+
+            // Configure DI
+            var services = new ServiceCollection();
+            services.AddHttpClient<ApiService>();
+            var serviceProvider = services.BuildServiceProvider();
+            App.ServiceProvider = serviceProvider;
+
+            builder.AfterSetup(_ =>
+            {
+                App.ServiceProvider = serviceProvider;
+            });
+
+            builder.StartWithClassicDesktopLifetime(args);
+        }
+
+        public static AppBuilder BuildAvaloniaApp()
+            => AppBuilder.Configure<App>()
+                .UsePlatformDetect()
+                .LogToTrace()
+                .UseReactiveUI();
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewLocator.cs =====
+
+using System;
+using Avalonia.Controls;
+using Avalonia.Controls.Templates;
+using TreasuryApp.Client.ViewModels;
+
+namespace TreasuryApp.Client;
+
+public class ViewLocator : IDataTemplate
+{
+
+    public Control? Build(object? param)
+    {
+        if (param is null)
+            return null;
+        
+        var name = param.GetType().FullName!.Replace("ViewModel", "View", StringComparison.Ordinal);
+        var type = Type.GetType(name);
+
+        if (type != null)
+        {
+            return (Control)Activator.CreateInstance(type)!;
+        }
+        
+        return new TextBlock { Text = "Not Found: " + name };
+    }
+
+    public bool Match(object? data)
+    {
+        return data is ViewModelBase;
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\DataSeeder.cs =====
+
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Data
+{
+    /// <summary>
+    /// Seeds initial data for TreasuryDbContext.
+    /// </summary>
+    public static class DataSeeder
+    {
+        public static void Seed(ModelBuilder builder)
+        {
+            // Seed currencies
+            builder.Entity<Currency>().HasData(
+                new Currency { CurrencyId = 1, Code = "EGP", Name = "Egyptian Pound", Symbol = "£" },
+                new Currency { CurrencyId = 2, Code = "USD", Name = "US Dollar", Symbol = "$" },
+                new Currency { CurrencyId = 3, Code = "EUR", Name = "Euro", Symbol = "€" }
+            );
+
+            // Seed roles
+            builder.Entity<IdentityRole>().HasData(
+                new IdentityRole { Id = "treasurer-role", Name = "Treasurer", NormalizedName = "TREASURER" },
+                new IdentityRole { Id = "accountant-role", Name = "Accountant", NormalizedName = "ACCOUNTANT" },
+                new IdentityRole { Id = "manager-role", Name = "Manager", NormalizedName = "MANAGER" }
+            );
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\TreasuryDbContext.cs =====
+
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
+using Newtonsoft.Json;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Data
+{
+    /// <summary>
+    /// EF Core DbContext for TreasuryApp, inherits from IdentityDbContext.
+    /// </summary>
+    public class TreasuryDbContext : IdentityDbContext<ApplicationUser>
+    {
+        public TreasuryDbContext() : base(new DbContextOptions<TreasuryDbContext>()) { }
+        public TreasuryDbContext(DbContextOptions<TreasuryDbContext> options)
+            : base(options)
+        {
+        }
+        private readonly IHttpContextAccessor _httpContextAccessor;
+
+        public TreasuryDbContext(DbContextOptions<TreasuryDbContext> options, IHttpContextAccessor httpContextAccessor)
+            : base(options)
+        {
+            _httpContextAccessor = httpContextAccessor;
+        }
+
+        public DbSet<Safe> Safes { get; set; }
+        public DbSet<BankAccount> BankAccounts { get; set; }
+        public DbSet<Currency> Currencies { get; set; }
+        public DbSet<Counterparty> Counterparties { get; set; }
+        public DbSet<Transaction> Transactions { get; set; }
+        public DbSet<Attachment> Attachments { get; set; }
+        public DbSet<AuditLog> AuditLogs { get; set; }
+         public override async Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
+        {
+            var userId = _httpContextAccessor?.HttpContext?.User?.Identity?.Name ?? "system";
+            var timestamp = DateTime.UtcNow;
+
+            var auditEntries = ChangeTracker.Entries()
+                .Where(e => e.State == EntityState.Added || e.State == EntityState.Modified || e.State == EntityState.Deleted)
+                .Select(e =>
+                {
+                    var audit = new AuditLog
+                    {
+                        Timestamp = timestamp,
+                        UserName = userId,
+                        EntityName = e.Entity.GetType().Name,
+                        Action = e.State.ToString(),
+                        BeforeJson = e.State == EntityState.Added ? null : JsonConvert.SerializeObject(e.OriginalValues.Properties.ToDictionary(p => p.Name, p => e.OriginalValues[p])),
+                        AfterJson = e.State == EntityState.Deleted ? null : JsonConvert.SerializeObject(e.CurrentValues.Properties.ToDictionary(p => p.Name, p => e.CurrentValues[p]))
+                    };
+                    return audit;
+                }).ToList();
+
+            var result = await base.SaveChangesAsync(cancellationToken);
+
+            if (auditEntries.Any())
+            {
+                AuditLogs.AddRange(auditEntries);
+                await base.SaveChangesAsync(cancellationToken);
+            }
+
+            return result;
+        }
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
+            base.OnModelCreating(builder);
+
+            // Decimal precision for money
+            builder.Entity<Transaction>()
+                .Property(t => t.Amount)
+                .HasColumnType("decimal(18,2)");
+
+            // RowVersion concurrency token
+            builder.Entity<Transaction>()
+                .Property<byte[]>("RowVersion")
+                .IsRowVersion();
+
+            // Unique indexes
+            builder.Entity<Currency>()
+                .HasIndex(c => c.Code)
+                .IsUnique();
+
+            builder.Entity<BankAccount>()
+                .HasIndex(b => b.AccountNumber)
+                .IsUnique();
+
+            // Relationships and cascade behaviors
+            builder.Entity<Transaction>()
+                .HasOne(t => t.Safe)
+                .WithMany(s => s.Transactions)
+                .HasForeignKey(t => t.SafeId)
+                .OnDelete(DeleteBehavior.SetNull);
+
+            builder.Entity<Transaction>()
+                .HasOne(t => t.BankAccount)
+                .WithMany(b => b.Transactions)
+                .HasForeignKey(t => t.BankAccountId)
+                .OnDelete(DeleteBehavior.SetNull);
+
+            builder.Entity<Transaction>()
+                .HasOne(t => t.Counterparty)
+                .WithMany(c => c.Transactions)
+                .HasForeignKey(t => t.CounterpartyId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<Transaction>()
+                .HasOne(t => t.Currency)
+                .WithMany() // or .WithMany(c => c.Transactions) if you add the property
+                .HasForeignKey(t => t.CurrencyId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<Attachment>()
+                .HasOne(a => a.Transaction)
+                .WithMany(t => t.Attachments)
+                .HasForeignKey(a => a.TransactionId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            builder.Entity<AuditLog>()
+                .HasOne(a => a.Transaction)
+                .WithMany(t => t.AuditLogs)
+                .HasForeignKey(a => a.TransactionId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            // Seed initial data
+            DataSeeder.Seed(builder);
+        }
+    }
+
+    /// <summary>
+    /// Application user for Identity.
+    /// </summary>
+    public class ApplicationUser : Microsoft.AspNetCore.Identity.IdentityUser
+    {
+        // Extend with custom properties if needed
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Data\TreasuryDbContextFactory.cs =====
+
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Design;
+
+
+namespace TreasuryApp.Data
+{    /// <summary>
+    /// Factory for creating TreasuryDbContext instances at design time.
+    /// </summary>
+public class TreasuryDbContextFactory : IDesignTimeDbContextFactory<TreasuryDbContext>
+{
+    public TreasuryDbContext CreateDbContext(string[] args)
+    {
+        var optionsBuilder = new DbContextOptionsBuilder<TreasuryDbContext>();
+        optionsBuilder.UseSqlServer("Server=(localdb)\\mssqllocaldb;Database=TreasuryAppDb;Trusted_Connection=True;MultipleActiveResultSets=true");
+        return new TreasuryDbContext(optionsBuilder.Options);
+    }
+}
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\appsettings.Development.json =====
+
+{
+ 
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=.;Database=TreasuryAppDb;Trusted_Connection=True;MultipleActiveResultSets=true"
+  },
+  "Jwt": {
+    "Secret": "YOUR_SUPER_SECRET_KEY_HERE",
+    "Issuer": "TreasuryAppIssuer",
+    "Audience": "TreasuryAppAudience",
+    "TokenLifetimeMinutes": 60
+  }
+ 
+   
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\appsettings.json =====
+
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Server\Program.cs =====
+
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi.Models;
+using TreasuryApp.Data;
+using TreasuryApp.Data.Services;
+using TreasuryApp.Core.Services;
+using AutoMapper;
+using System.Text;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Logging
+builder.Logging.ClearProviders();
+builder.Logging.AddConsole();
+
+// Kestrel configuration
+builder.WebHost.ConfigureKestrel(options =>
+{
+    options.AddServerHeader = false;
+});
+
+// Read connection string
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+
+// Add DbContext
+builder.Services.AddDbContext<TreasuryDbContext>(options =>
+    options.UseSqlServer(connectionString));
+
+// Add Identity
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
+    .AddEntityFrameworkStores<TreasuryDbContext>()
+    .AddDefaultTokenProviders();
+
+// JWT Authentication
+var jwtSettings = builder.Configuration.GetSection("Jwt");
+var key = Encoding.UTF8.GetBytes(jwtSettings["Secret"]);
+builder.Services.AddAuthentication(options =>
+{
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+})
+.AddJwtBearer(options =>
+{
+    options.TokenValidationParameters = new TokenValidationParameters
+    {
+        ValidateIssuer = true,
+        ValidateAudience = true,
+        ValidateLifetime = true,
+        ValidateIssuerSigningKey = true,
+        ValidIssuer = jwtSettings["Issuer"],
+        ValidAudience = jwtSettings["Audience"],
+        IssuerSigningKey = new SymmetricSecurityKey(key),
+        ClockSkew = TimeSpan.Zero
+    };
+});
+
+// CORS policy
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowDesktopClient", policy =>
+    {
+        policy.WithOrigins("http://localhost:5002")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+    options.AddPolicy("AllowSwagger", policy =>
+    {
+        policy.WithOrigins("http://localhost:5000", "https://localhost:5001")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
+
+// AutoMapper
+builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
+
+// Controllers
+builder.Services.AddControllers();
+
+// Swagger
+builder.Services.AddSwaggerGen(c =>
+{
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "TreasuryApp API", Version = "v1" });
+    c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Description = "JWT Authorization header using the Bearer scheme.",
+        Name = "Authorization",
+        In = ParameterLocation.Header,
+        Type = SecuritySchemeType.Http,
+        Scheme = "bearer"
+    });
+    c.AddSecurityRequirement(new OpenApiSecurityRequirement
+    {
+        {
+            new OpenApiSecurityScheme
+            {
+                Reference = new OpenApiReference { Type = ReferenceType.SecurityScheme, Id = "Bearer" }
+            },
+            new string[] {}
+        }
+    });
+});
+
+builder.Services.AddScoped<IBankAccountService, BankAccountService>();
+
+var app = builder.Build();
+
+// Middleware
+app.UseHttpsRedirection();
+app.UseCors("AllowDesktopClient");
+app.UseCors("AllowSwagger");
+app.UseAuthentication();
+app.UseAuthorization();
+
+app.UseSwagger();
+app.UseSwaggerUI(c =>
+{
+    c.SwaggerEndpoint("/swagger/v1/swagger.json", "TreasuryApp API v1");
+    c.RoutePrefix = "swagger";
+});
+
+app.MapControllers();
+
+app.Run();
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Tests\UnitTest1.cs =====
+
+namespace TreasuryApp.Tests;
+
+public class UnitTest1
+{
+    [Fact]
+    public void Test1()
+    {
+
+    }
+}
+
+
+// =======================================
+
+

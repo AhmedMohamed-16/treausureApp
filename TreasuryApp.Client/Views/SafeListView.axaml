@@ -1,0 +1,18 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="TreasuryApp.Client.Views.SafeListView">
+    <StackPanel>
+        <TextBlock Text="Safes" FontWeight="Bold" FontSize="18" Margin="0,0,0,10"/>
+        <ListBox Items="{Binding Safes}">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding Name}" FontWeight="Bold" Margin="0,0,10,0"/>
+                        <TextBlock Text="Balance: "/>
+                        <TextBlock Text="{Binding Balance}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </StackPanel>
+</UserControl>

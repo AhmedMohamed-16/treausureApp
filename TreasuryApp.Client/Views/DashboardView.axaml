@@ -1,0 +1,66 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:oxy="clr-namespace:OxyPlot.Avalonia;assembly=OxyPlot.Avalonia"
+             x:Class="TreasuryApp.Client.Views.DashboardView">
+  <StackPanel Margin="24" Spacing="16">
+    <TextBlock Text="Dashboard" FontSize="28" FontWeight="Bold" Margin="0,0,0,12"/>
+    <StackPanel Orientation="Horizontal" Spacing="16">
+      <Border Background="#EEE" Padding="12" CornerRadius="8">
+        <StackPanel>
+          <TextBlock Text="Total Balance" FontWeight="Bold"/>
+          <TextBlock Text="{Binding TotalBalance}" FontSize="20"/>
+        </StackPanel>
+      </Border>
+      <Border Background="#EEE" Padding="12" CornerRadius="8">
+        <StackPanel>
+          <TextBlock Text="Cash Balance" FontWeight="Bold"/>
+          <TextBlock Text="{Binding CashBalance}" FontSize="20"/>
+        </StackPanel>
+      </Border>
+      <Border Background="#EEE" Padding="12" CornerRadius="8">
+        <StackPanel>
+          <TextBlock Text="Bank Balance" FontWeight="Bold"/>
+          <TextBlock Text="{Binding BankBalance}" FontSize="20"/>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+    <GroupBox Header="Balances">
+      <ItemsControl Items="{Binding Balances}">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <StackPanel Orientation="Horizontal">
+              <TextBlock Text="{Binding Type}" Width="60"/>
+              <TextBlock Text="{Binding Name}" Width="120"/>
+              <TextBlock Text="{Binding CurrencyId}" Width="60"/>
+              <TextBlock Text="{Binding Balance}" Width="80"/>
+            </StackPanel>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </GroupBox>
+    <GroupBox Header="Cashflow (Last 30 Days)">
+      <ItemsControl Items="{Binding Cashflow}">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <StackPanel Orientation="Horizontal">
+              <TextBlock Text="{Binding Date}" Width="100"/>
+              <TextBlock Text="{Binding Inflow}" Width="80"/>
+              <TextBlock Text="{Binding Outflow}" Width="80"/>
+            </StackPanel>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </GroupBox>
+    <GroupBox Header="Recent Transactions">
+      <DataGrid Items="{Binding RecentTransactions}" AutoGenerateColumns="False" Height="200"
+                SelectionChanged="RecentTransactionSelected">
+        <DataGrid.Columns>
+          <DataGridTextColumn Header="Date" Binding="{Binding Date}" Width="*"/>
+          <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="*"/>
+          <DataGridTextColumn Header="Amount" Binding="{Binding Amount}" Width="*"/>
+          <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="*"/>
+        </DataGrid.Columns>
+      </DataGrid>
+    </GroupBox>
+  </StackPanel>
+</UserControl>

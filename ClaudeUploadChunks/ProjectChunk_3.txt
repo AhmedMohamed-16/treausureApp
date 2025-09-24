@@ -1,0 +1,2230 @@
+﻿// ===== File: TreasuryApp.Client\obj\TreasuryApp.Client.csproj.nuget.dgspec.json =====
+
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Client\\TreasuryApp.Client.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Client\\TreasuryApp.Client.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Client\\TreasuryApp.Client.csproj",
+        "projectName": "TreasuryApp.Client",
+        "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Client\\TreasuryApp.Client.csproj",
+        "packagesPath": "C:\\Users\\EGYPT_LAPTOP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Client\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\EGYPT_LAPTOP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj": {
+                "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj"
+              },
+              "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj": {
+                "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.6, )"
+            },
+            "Avalonia.Desktop": {
+              "target": "Package",
+              "version": "[11.3.6, )"
+            },
+            "Avalonia.Diagnostics": {
+              "target": "Package",
+              "version": "[11.3.6, )"
+            },
+            "Avalonia.Fonts.Inter": {
+              "target": "Package",
+              "version": "[11.3.6, )"
+            },
+            "Avalonia.ReactiveUI": {
+              "target": "Package",
+              "version": "[11.3.6, )"
+            },
+            "Avalonia.Themes.Fluent": {
+              "target": "Package",
+              "version": "[11.3.6, )"
+            },
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.105.0, )"
+            },
+            "CommunityToolkit.Mvvm": {
+              "target": "Package",
+              "version": "[8.4.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "OxyPlot.Avalonia": {
+              "target": "Package",
+              "version": "[2.1.0, )"
+            },
+            "QuestPDF": {
+              "target": "Package",
+              "version": "[2025.7.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj",
+        "projectName": "TreasuryApp.Core",
+        "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj",
+        "packagesPath": "C:\\Users\\EGYPT_LAPTOP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\EGYPT_LAPTOP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.3.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj",
+        "projectName": "TreasuryApp.Data",
+        "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\TreasuryApp.Data.csproj",
+        "packagesPath": "C:\\Users\\EGYPT_LAPTOP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\EGYPT_LAPTOP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj": {
+                "projectPath": "C:\\Users\\EGYPT_LAPTOP\\Desktop\\New folder (3)\\TreasuryApp.Core\\TreasuryApp.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Services\ApiService.cs =====
+
+using System.Net.Http;
+using System.Threading.Tasks;
+using TreasuryApp.Core.DTOs;
+using System.Collections.Generic;
+using Newtonsoft.Json;
+using System.Text;
+using System.IO;
+
+namespace TreasuryApp.Client.Services
+{
+    public class ApiService
+    {
+        private readonly HttpClient _httpClient;
+
+        public ApiService(HttpClient httpClient)
+        {
+            _httpClient = httpClient;
+        }
+
+        public async Task<List<BankAccountDto>> GetBankAccountsAsync()
+        {
+            var response = await _httpClient.GetStringAsync("/api/bankaccounts");
+            return JsonConvert.DeserializeObject<List<BankAccountDto>>(response);
+        }
+
+        public async Task<List<BalanceItemDto>> GetDashboardBalancesAsync()
+        {
+            var response = await _httpClient.GetStringAsync("/api/dashboard/balances");
+            return JsonConvert.DeserializeObject<List<BalanceItemDto>>(response);
+        }
+
+        public async Task<List<CashflowItemDto>> GetDashboardCashflowAsync()
+        {
+            var response = await _httpClient.GetStringAsync("/api/dashboard/cashflow");
+            return JsonConvert.DeserializeObject<List<CashflowItemDto>>(response);
+        }
+
+        public async Task<List<CurrencyDto>> GetCurrenciesAsync()
+        {
+            var response = await _httpClient.GetStringAsync("/api/currencies");
+            return JsonConvert.DeserializeObject<List<CurrencyDto>>(response);
+        }
+
+        public async Task<List<CounterpartyDto>> GetCounterpartiesAsync()
+        {
+            var response = await _httpClient.GetStringAsync("/api/counterparties");
+            return JsonConvert.DeserializeObject<List<CounterpartyDto>>(response);
+        }
+
+        public async Task<DashboardDto> GetDashboardAsync()
+        {
+            var response = await _httpClient.GetStringAsync("/api/dashboard");
+            return JsonConvert.DeserializeObject<DashboardDto>(response);
+        }
+
+        public async Task<bool> CreateBankAccountAsync(CreateBankAccountDto dto)
+        {
+            var content = new StringContent(JsonConvert.SerializeObject(dto), System.Text.Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("/api/bankaccounts", content);
+            return response.IsSuccessStatusCode;
+        }
+
+        public async Task<bool> CreateSafeAsync(CreateSafeDto dto)
+        {
+            var content = new StringContent(JsonConvert.SerializeObject(dto), System.Text.Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("/api/safes", content);
+            return response.IsSuccessStatusCode;
+        }
+
+        public async Task<LoginResponse> LoginAsync(string username, string password)
+        {
+            var payload = new { Username = username, Password = password };
+            var content = new StringContent(JsonConvert.SerializeObject(payload), Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("/api/auth/login", content);
+            if (!response.IsSuccessStatusCode)
+                return null;
+            var json = await response.Content.ReadAsStringAsync();
+            return JsonConvert.DeserializeObject<LoginResponse>(json);
+        }
+
+        public async Task<List<ApprovalItem>> GetPendingApprovalsAsync()
+        {
+            var response = await _httpClient.GetStringAsync("/api/approvals/pending");
+            return JsonConvert.DeserializeObject<List<ApprovalItem>>(response);
+        }
+
+        public async Task<byte[]> ExportTransactionsAsync(string url)
+        {
+            var response = await _httpClient.GetAsync(url);
+            if (!response.IsSuccessStatusCode)
+                return null;
+            return await response.Content.ReadAsByteArrayAsync();
+        }
+
+        public async Task<ImportPreviewDto> ImportTransactionsAsync(string filePath, string fileName)
+        {
+            using var form = new MultipartFormDataContent();
+            using var fileStream = File.OpenRead(filePath);
+            var fileContent = new StreamContent(fileStream);
+            fileContent.Headers.ContentType = new System.Net.Http.Headers.MediaTypeHeaderValue("application/octet-stream");
+            form.Add(fileContent, "file", fileName);
+            var resp = await _httpClient.PostAsync("/api/imports/transactions", form);
+            if (!resp.IsSuccessStatusCode)
+                return null;
+            var preview = JsonConvert.DeserializeObject<ImportPreviewDto>(await resp.Content.ReadAsStringAsync());
+            return preview;
+        }
+
+        public async Task<bool> CreateTransactionAsync(CreateTransactionDto dto)
+        {
+            var content = new StringContent(JsonConvert.SerializeObject(dto), Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("/api/transactions", content);
+            return response.IsSuccessStatusCode;
+        }
+
+        public async Task<AttachmentDto?> UploadAttachmentAsync(AttachmentDto dto)
+        {
+            var content = new StringContent(JsonConvert.SerializeObject(dto), Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync("/api/attachments/upload", content);
+            if (!response.IsSuccessStatusCode)
+                return null;
+            var responseContent = await response.Content.ReadAsStringAsync();
+            return JsonConvert.DeserializeObject<AttachmentDto>(responseContent);
+        }
+
+        public async Task<bool> ApproveAsync(int id, string comment)
+        {
+            var payload = new { Comment = comment };
+            var content = new StringContent(JsonConvert.SerializeObject(payload), Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync($"/api/approval/{id}/approve", content);
+            return response.IsSuccessStatusCode;
+        }
+
+        public async Task<bool> RejectAsync(int id, string comment)
+        {
+            var payload = new { Comment = comment };
+            var content = new StringContent(JsonConvert.SerializeObject(payload), Encoding.UTF8, "application/json");
+            var response = await _httpClient.PostAsync($"/api/approval/{id}/reject", content);
+            return response.IsSuccessStatusCode;
+        }
+
+        // Add other API methods as needed
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\ApprovalsViewModel.cs =====
+
+using System;
+using System.Collections.ObjectModel;
+using System.Linq;
+using System.Threading.Tasks;
+using Avalonia.Controls;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using TreasuryApp.Client.Services;
+using TreasuryApp.Core.DTOs;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class ApprovalsViewModel : ObservableObject
+    {
+        private readonly ApiService _apiService;
+
+        [ObservableProperty] private ObservableCollection<ApprovalItem> pendingItems = new();
+        [ObservableProperty] private ObservableCollection<ApprovalItem> selectedItems = new();
+        [ObservableProperty] private ApprovalItem detailItem;
+        [ObservableProperty] private string approvalComment;
+        [ObservableProperty] private string detailResultMessage;
+        [ObservableProperty] private string detailErrorMessage;
+        public bool IsDetailOpen { get; set; }
+
+        public bool CanBulkAction => SelectedItems != null && SelectedItems.Count > 0;
+
+        public ApprovalsViewModel(ApiService apiService)
+        {
+            _apiService = apiService;
+            LoadPending();
+        }
+
+        private async void LoadPending()
+        {
+            var items = await _apiService.GetPendingApprovalsAsync();
+            PendingItems.Clear();
+            foreach (var item in items)
+                PendingItems.Add(item);
+        }
+
+        public void OnSelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (e.AddedItems.Count > 0 && e.AddedItems[0] is ApprovalItem item)
+            {
+                DetailItem = item;
+                IsDetailOpen = true;
+                ApprovalComment = string.Empty;
+                DetailResultMessage = string.Empty;
+                DetailErrorMessage = string.Empty;
+            }
+        }
+
+        [RelayCommand]
+        public async Task BulkApprove()
+        {
+            foreach (var item in SelectedItems.ToList())
+            {
+                await ApproveItem(item.Id, "Bulk approved");
+                PendingItems.Remove(item);
+            }
+        }
+
+        [RelayCommand]
+        public async Task BulkReject()
+        {
+            foreach (var item in SelectedItems.ToList())
+            {
+                await RejectItem(item.Id, "Bulk rejected");
+                PendingItems.Remove(item);
+            }
+        }
+
+        [RelayCommand]
+        public async Task ApproveDetail()
+        {
+            if (DetailItem != null)
+            {
+                var success = await ApproveItem(DetailItem.Id, ApprovalComment);
+                if (success)
+                {
+                    DetailResultMessage = "Approved.";
+                    PendingItems.Remove(DetailItem);
+                    IsDetailOpen = false;
+                }
+                else
+                {
+                    DetailErrorMessage = "Approval failed.";
+                }
+            }
+        }
+
+        [RelayCommand]
+        public async Task RejectDetail()
+        {
+            if (DetailItem != null)
+            {
+                var success = await RejectItem(DetailItem.Id, ApprovalComment);
+                if (success)
+                {
+                    DetailResultMessage = "Rejected.";
+                    PendingItems.Remove(DetailItem);
+                    IsDetailOpen = false;
+                }
+                else
+                {
+                    DetailErrorMessage = "Rejection failed.";
+                }
+            }
+        }
+
+        [RelayCommand]
+        public void CloseDetail()
+        {
+            IsDetailOpen = false;
+            DetailItem = null;
+            ApprovalComment = string.Empty;
+            DetailResultMessage = string.Empty;
+            DetailErrorMessage = string.Empty;
+        }
+
+        private async Task<bool> ApproveItem(int id, string comment)
+        {
+            return await _apiService.ApproveAsync(id, comment);
+        }
+
+        private async Task<bool> RejectItem(int id, string comment)
+        {
+            return await _apiService.RejectAsync(id, comment);
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\AttachmentPreviewViewModel.cs =====
+
+using Avalonia.Media.Imaging;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class AttachmentPreviewViewModel : ObservableObject
+    {
+        [ObservableProperty] private Bitmap imageSource;
+        [ObservableProperty] private string fileName;
+        [RelayCommand] private void Download()
+        {
+            // TODO: Implement download logic
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\AuditLogViewModel.cs =====
+
+using System;
+using System.Collections.ObjectModel;
+using CommunityToolkit.Mvvm.ComponentModel;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class AuditLogViewModel : ObservableObject
+    {
+        [ObservableProperty] private ObservableCollection<AuditLogItem> auditLogs = new();
+
+        public class AuditLogItem
+        {
+            public DateTime Date { get; set; }
+            public string User { get; set; }
+            public string Action { get; set; }
+            public string BeforeJson { get; set; }
+            public string AfterJson { get; set; }
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\BankAccountListViewModel.cs =====
+
+using System.Collections.ObjectModel;
+using CommunityToolkit.Mvvm.ComponentModel;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class BankAccountListViewModel : ObservableObject
+    {
+        [ObservableProperty] private ObservableCollection<BankAccountItem> bankAccounts = new();
+
+        public class BankAccountItem
+        {
+            public string Name { get; set; }
+            public decimal Balance { get; set; }
+            public string Currency { get; set; }
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\DashboardViewModel.cs =====
+
+using System;
+using System.Collections.ObjectModel;
+using System.Threading.Tasks;
+using CommunityToolkit.Mvvm.ComponentModel;
+using OxyPlot;
+using OxyPlot.Series;
+using TreasuryApp.Client.Services;
+using Avalonia.Controls;
+using TreasuryApp.Core.DTOs;
+using System.Linq;
+using TreasuryApp.Client.Views; // Fix reference to TransactionDetailView: use correct namespaces or types, or replace with navigation logic as needed
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class DashboardViewModel : ObservableObject
+    {
+        private readonly ApiService _apiService;
+
+        [ObservableProperty] private decimal totalBalance;
+        [ObservableProperty] private decimal cashBalance;
+        [ObservableProperty] private decimal bankBalance;
+        [ObservableProperty] private PlotModel cashflowPlotModel;
+        [ObservableProperty] private ObservableCollection<TransactionDto> recentTransactions = new();
+        [ObservableProperty] private ObservableCollection<BalanceItemDto> balances = new();
+        [ObservableProperty] private ObservableCollection<CashflowItemDto> cashflow = new();
+
+        public DashboardViewModel(ApiService apiService)
+        {
+            _apiService = apiService;
+            LoadDashboard();
+        }
+
+        private async void LoadDashboard()
+        {
+            await LoadBalances();
+            await LoadCashflow();
+            await LoadRecentTransactions();
+        }
+
+        private async Task LoadBalances()
+        {
+            var data = await _apiService.GetDashboardBalancesAsync();
+            Balances.Clear();
+            foreach (var item in data)
+                Balances.Add(item);
+        }
+
+        private async Task LoadCashflow()
+        {
+            var data = await _apiService.GetDashboardCashflowAsync();
+            Cashflow.Clear();
+            foreach (var item in data)
+                Cashflow.Add(item);
+            // Optionally update chart here
+        }
+
+        private async Task LoadRecentTransactions()
+        {
+            // You may need to add a method to ApiService for recent transactions if not present
+            var resp = await _apiService.GetDashboardAsync(); // Example usage, adjust as needed
+            RecentTransactions.Clear();
+            // If resp contains Items, add them
+            // foreach (var tx in resp.Items)
+            //     RecentTransactions.Add(tx);
+        }
+
+        public void RecentTransactionSelected(object sender, SelectionChangedEventArgs e)
+        {
+            if (e.AddedItems.Count > 0 && e.AddedItems[0] is TransactionDto tx)
+            {
+                // Open detail view (replace with your navigation logic)
+                var detail = new TransactionDetailView { DataContext = tx };
+                var window = (Window)sender;
+                window.Content = detail;
+            }
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\ImportViewModel.cs =====
+
+using System.Collections.ObjectModel;
+using System.IO;
+using System.Threading.Tasks;
+using Avalonia.Controls;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using TreasuryApp.Client.Services;
+using TreasuryApp.Core.DTOs;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class ImportViewModel : ObservableObject
+    {
+        private readonly ApiService _apiService;
+        [ObservableProperty] private string selectedFileName;
+        [ObservableProperty] private ObservableCollection<CreateTransactionDto> previewTransactions = new();
+        [ObservableProperty] private ObservableCollection<string> previewErrors = new();
+        [ObservableProperty] private bool canConfirmImport;
+        private string _filePath;
+
+        public ImportViewModel(ApiService apiService)
+        {
+            _apiService = apiService;
+        }
+
+        [RelayCommand]
+        public async Task SelectFile()
+        {
+            var dialog = new OpenFileDialog
+            {
+                AllowMultiple = false,
+                Filters = { new FileDialogFilter { Name = "CSV/Excel", Extensions = { "csv", "xlsx" } } }
+            };
+            var result = await dialog.ShowAsync(null);
+            if (result != null && result.Length > 0)
+            {
+                SelectedFileName = Path.GetFileName(result[0]);
+                _filePath = result[0];
+            }
+        }
+
+        [RelayCommand]
+        public async Task Upload()
+        {
+            if (string.IsNullOrEmpty(_filePath)) return;
+            var preview = await _apiService.ImportTransactionsAsync(_filePath, SelectedFileName);
+            if (preview != null)
+            {
+                PreviewTransactions.Clear();
+                PreviewErrors.Clear();
+                foreach (var t in preview.Transactions)
+                    PreviewTransactions.Add(t);
+                foreach (var err in preview.Errors)
+                    PreviewErrors.Add(err);
+                CanConfirmImport = true;
+            }
+        }
+
+        [RelayCommand]
+        public async Task ConfirmImport()
+        {
+            // Implement actual import logic (e.g., send previewTransactions to server)
+            // For now, just clear preview
+            PreviewTransactions.Clear();
+            PreviewErrors.Clear();
+            CanConfirmImport = false;
+        }
+    }
+
+    public class ImportPreviewDto
+    {
+        public ObservableCollection<CreateTransactionDto> Transactions { get; set; }
+        public ObservableCollection<string> Errors { get; set; }
+        public ObservableCollection<string> Warnings { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\LoginViewModel.cs =====
+
+using System;
+using System.Net.Http;
+using System.Text;
+using System.Text.Json;
+using System.Threading.Tasks;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using TreasuryApp.Client.Services;
+using Avalonia.Controls;
+using System.Security.Cryptography;
+using System.IO;
+using TreasuryApp.Client.Views; // Add this using directive for correct namespace
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class LoginViewModel : ObservableObject
+    {
+        private readonly ApiService _apiService;
+        private readonly Window _window;
+
+        [ObservableProperty]
+        private string username;
+
+        [ObservableProperty]
+        private string password;
+
+        [ObservableProperty]
+        private string errorMessage;
+
+        public LoginViewModel(ApiService apiService, Window window)
+        {
+            _apiService = apiService;
+            _window = window;
+        }
+
+        public bool CanLogin => !string.IsNullOrWhiteSpace(Username) && !string.IsNullOrWhiteSpace(Password);
+
+        [RelayCommand]
+        public async Task Login()
+        {
+            ErrorMessage = string.Empty;
+            try
+            {
+                var result = await _apiService.LoginAsync(Username, Password);
+                if (result == null)
+                {
+                    ErrorMessage = "Invalid credentials.";
+                    return;
+                }
+                SaveTokenSecure(result.Token);
+                var dashboard = new DashboardView();
+                _window.Content = dashboard;
+            }
+            catch (Exception ex)
+            {
+                ErrorMessage = ex.Message;
+            }
+        }
+
+        private void SaveTokenSecure(string token)
+        {
+            // Windows: Data Protection API (DPAPI)
+            var data = Encoding.UTF8.GetBytes(token);
+            var protectedData = ProtectedData.Protect(data, null, DataProtectionScope.CurrentUser);
+            File.WriteAllBytes("user.jwt", protectedData);
+
+            // For cross-platform, use a library like Xamarin.Essentials SecureStorage or OS-specific APIs.
+            // This example is Windows-only.
+        }
+
+        private class LoginResponse
+        {
+            public string Token { get; set; }
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\MainWindowViewModel.cs =====
+
+namespace TreasuryApp.Client.ViewModels;
+
+public partial class MainWindowViewModel : ViewModelBase
+{
+    public string Greeting { get; } = "Welcome to Avalonia!";
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\ReportViewModel.cs =====
+
+using System.Collections.ObjectModel;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using System.Threading.Tasks;
+using System.IO;
+using System;
+using TreasuryApp.Client.Services;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class ReportViewModel : ObservableObject
+    {
+        private readonly ApiService _apiService;
+
+        public ReportViewModel(ApiService apiService)
+        {
+            _apiService = apiService;
+        }
+
+        [ObservableProperty] private ObservableCollection<string> reportTypes = new();
+        [ObservableProperty] private string selectedReportType;
+        [ObservableProperty] private ObservableCollection<ReportItem> reports = new();
+        [ObservableProperty] private DateTime fromDate = DateTime.Today.AddDays(-7);
+        [ObservableProperty] private DateTime toDate = DateTime.Today;
+
+        [RelayCommand]
+        private void GenerateReport()
+        {
+            // TODO: Implement report generation logic
+        }
+
+        [RelayCommand]
+        public async Task ExportTransactions(string format)
+        {
+            var url = $"/api/reports/export/transactions?from={FromDate:yyyy-MM-dd}&to={ToDate:yyyy-MM-dd}&format={format}";
+            var bytes = await _apiService.ExportTransactionsAsync(url);
+            if (bytes != null)
+            {
+                var fileName = format == "excel" ? "transactions.xlsx" : "transactions.pdf";
+                var path = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), fileName);
+                await File.WriteAllBytesAsync(path, bytes);
+                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(path) { UseShellExecute = true });
+            }
+        }
+
+        public class ReportItem
+        {
+            public string Title { get; set; }
+            public string Content { get; set; }
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\SafeListViewModel.cs =====
+
+using System.Collections.ObjectModel;
+using CommunityToolkit.Mvvm.ComponentModel;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class SafeListViewModel : ObservableObject
+    {
+        [ObservableProperty] private ObservableCollection<SafeItem> safes = new();
+
+        public class SafeItem
+        {
+            public string Name { get; set; }
+            public decimal Balance { get; set; }
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\TransactionDetailViewModel.cs =====
+
+using System;
+using Avalonia.Media.Imaging;
+using CommunityToolkit.Mvvm.ComponentModel;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class TransactionDetailViewModel : ObservableObject
+    {
+        [ObservableProperty] private decimal amount;
+        [ObservableProperty] private string counterparty;
+        [ObservableProperty] private string description;
+        [ObservableProperty] private DateTime date;
+        [ObservableProperty] private AttachmentItem[] attachments;
+
+        public class AttachmentItem
+        {
+            public string FileName { get; set; }
+            public string Url { get; set; }
+            public Bitmap Thumbnail { get; set; }
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\TransactionFormViewModel.cs =====
+
+using System;
+using System.Collections.ObjectModel;
+using System.IO;
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Text.Json;
+using System.Threading.Tasks;
+using Avalonia.Controls;
+using Avalonia.Input;
+using Avalonia.Media.Imaging;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using TreasuryApp.Client.Services;
+using TreasuryApp.Core.DTOs;
+using TreasuryApp.Core.Models;
+using System.Linq;
+
+namespace TreasuryApp.Client.ViewModels
+{
+    public partial class TransactionFormViewModel : ObservableObject
+    {
+        private readonly ApiService _apiService;
+
+        [ObservableProperty] private DateTime date = DateTime.Today;
+        [ObservableProperty] private string type;
+        [ObservableProperty] private decimal amount;
+        [ObservableProperty] private string currency;
+        [ObservableProperty] private string fromAccount;
+        [ObservableProperty] private string toAccount;
+        [ObservableProperty] private string counterparty;
+        [ObservableProperty] private string description;
+        [ObservableProperty] private ObservableCollection<string> transactionTypes = new() { "Receipt", "Payment", "Transfer" };
+        [ObservableProperty] private ObservableCollection<string> currencies = new();
+        [ObservableProperty] private ObservableCollection<string> accounts = new();
+        [ObservableProperty] private ObservableCollection<string> counterparties = new();
+        [ObservableProperty] private ObservableCollection<AttachmentDto> attachments = new();
+        [ObservableProperty] private string resultMessage;
+        [ObservableProperty] private string errorMessage;
+
+        public bool IsTransfer => Type == "Transfer";
+        public bool CanSubmit => Amount > 0 && !string.IsNullOrWhiteSpace(Type) && !string.IsNullOrWhiteSpace(Currency);
+
+        public TransactionFormViewModel(ApiService apiService)
+        {
+            _apiService = apiService;
+            LoadLookups();
+        }
+
+        private async void LoadLookups()
+        {
+            currencies.Clear();
+            accounts.Clear();
+            counterparties.Clear();
+
+            var curList = await _apiService.GetCurrenciesAsync();
+            foreach (var c in curList.Select(x => x.Code)) currencies.Add(c);
+
+            var accList = await _apiService.GetBankAccountsAsync();
+            foreach (var a in accList.Select(x => x.AccountNumber)) accounts.Add(a);
+
+            var cpList = await _apiService.GetCounterpartiesAsync();
+            foreach (var cp in cpList.Select(x => x.Name)) counterparties.Add(cp);
+        }
+
+        [RelayCommand]
+        public async Task PickAttachment()
+        {
+            var dlg = new OpenFileDialog
+            {
+                AllowMultiple = true,
+                Filters = { new FileDialogFilter { Name = "Files", Extensions = { "pdf", "jpg", "jpeg", "png" } } }
+            };
+            var files = await dlg.ShowAsync(new Window());
+            if (files != null)
+            {
+                foreach (var file in files)
+                    await UploadAttachment(file);
+            }
+        }
+
+        public async void AttachmentDrop(object sender, DragEventArgs e)
+        {
+            if (e.Data.Contains(DataFormats.FileNames))
+            {
+                var files = e.Data.GetFileNames();
+                foreach (var file in files)
+                    await UploadAttachment(file);
+            }
+        }
+
+        private async Task UploadAttachment(string filePath)
+        {
+            try
+            {
+                var fileName = Path.GetFileName(filePath);
+                var dto = new AttachmentDto { FileName = fileName, Url = filePath };
+                var uploadedDto = await _apiService.UploadAttachmentAsync(dto);
+                if (uploadedDto != null)
+                {
+                    Attachments.Add(uploadedDto);
+                }
+                else
+                {
+                    ErrorMessage = "Attachment upload failed.";
+                }
+            }
+            catch (Exception ex)
+            {
+                ErrorMessage = "Attachment error: " + ex.Message;
+            }
+        }
+
+        [RelayCommand]
+        public async Task Submit()
+        {
+            ErrorMessage = string.Empty;
+            ResultMessage = string.Empty;
+            try
+            {
+                // Map string selections to IDs using lookup lists
+                var currencyObj = (await _apiService.GetCurrenciesAsync()).FirstOrDefault(x => x.Code == Currency);
+                var counterpartyObj = (await _apiService.GetCounterpartiesAsync()).FirstOrDefault(x => x.Name == Counterparty);
+                var accountObj = (await _apiService.GetBankAccountsAsync()).FirstOrDefault(x => x.AccountNumber == FromAccount);
+                var transactionType = Enum.TryParse<TransactionType>(Type, out var tType) ? tType : TransactionType.Receipt;
+
+                var dto = new CreateTransactionDto
+                {
+                    Amount = Amount,
+                    Type = transactionType,
+                    CounterpartyId = counterpartyObj?.Id ?? 0,
+                    CurrencyId = currencyObj?.Id ?? 0,
+                    BankAccountId = accountObj?.BankAccountId,
+                    Date = Date,
+                    CreatedBy = "CurrentUser", // Replace with actual user context
+                    Description = Description
+                };
+                bool result = await _apiService.CreateTransactionAsync(dto);
+                ResultMessage = result ? "Transaction created successfully." : "Transaction creation failed.";
+            }
+            catch (Exception ex)
+            {
+                ErrorMessage = "Error: " + ex.Message;
+            }
+        }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\ViewModels\ViewModelBase.cs =====
+
+using CommunityToolkit.Mvvm.ComponentModel;
+
+namespace TreasuryApp.Client.ViewModels;
+
+public class ViewModelBase : ObservableObject
+{
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\ApprovalsView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class ApprovalsView : UserControl
+    {
+        public ApprovalsView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\AttachmentPreviewView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class AttachmentPreviewView : UserControl
+    {
+        public AttachmentPreviewView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\AuditLogView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class AuditLogView : UserControl
+    {
+        public AuditLogView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\BankAccountListView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class BankAccountListView : UserControl
+    {
+        public BankAccountListView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\DashboardView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class DashboardView : UserControl
+    {
+        public DashboardView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\ImportView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class ImportView : UserControl
+    {
+        public ImportView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\LoginView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class LoginView : UserControl
+    {
+        public LoginView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\MainWindow.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views;
+
+public partial class MainWindow : Window
+{
+    public MainWindow()
+    {
+        InitializeComponent();
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\ReportView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class ReportView : UserControl
+    {
+        public ReportView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\SafeListView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class SafeListView : UserControl
+    {
+        public SafeListView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\TransactionDetailView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class TransactionDetailView : UserControl
+    {
+        public TransactionDetailView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Client\Views\TransactionFormView.axaml.cs =====
+
+using Avalonia.Controls;
+
+namespace TreasuryApp.Client.Views
+{
+    public partial class TransactionFormView : UserControl
+    {
+        public TransactionFormView()
+        {
+            InitializeComponent();
+        }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\ApprovalItem.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class ApprovalItem
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Status { get; set; }
+        // Add other properties as needed
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\AttachmentDto.cs =====
+
+using System;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class AttachmentDto
+    {
+        public int AttachmentId { get; set; }
+        public string FileName { get; set; }
+        public string Url { get; set; }
+        public DateTime UploadedAt { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\BankAccountDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class BankAccountDto
+    {
+        public int BankAccountId { get; set; }
+        public string BankName { get; set; }
+        public string AccountNumber { get; set; }
+        public int CurrencyId { get; set; }
+        public string CurrencyCode { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\CounterpartyDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class CounterpartyDto
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Type { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\CreateBankAccountDto.cs =====
+
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class CreateBankAccountDto
+    {
+        [Required]
+        public string BankName { get; set; }
+        [Required]
+        public string AccountNumber { get; set; }
+        [Required]
+        public int CurrencyId { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\CreateSafeDto.cs =====
+
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class CreateSafeDto
+    {
+        [Required]
+        public string Name { get; set; }
+        public string Location { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\CreateTransactionDto.cs =====
+
+using System;
+using System.ComponentModel.DataAnnotations;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class CreateTransactionDto
+    {
+        [Required]
+        public decimal Amount { get; set; }
+
+        [Required]
+        public TransactionType Type { get; set; }
+
+        [Required]
+        public int CounterpartyId { get; set; }
+
+        [Required]
+        public int CurrencyId { get; set; }
+
+        public int? SafeId { get; set; }
+        public int? BankAccountId { get; set; }
+        public DateTime Date { get; set; } = DateTime.UtcNow;
+        public string CreatedBy { get; set; }
+        public string Description { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\CreateTransferDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class CreateTransferDto
+    {
+        public int FromAccountId { get; set; }
+        public int ToAccountId { get; set; }
+        public decimal Amount { get; set; }
+        public string Description { get; set; }
+        public int SourceBankAccountId { get; set; }
+        public int TargetBankAccountId { get; set; }
+        public int CurrencyId { get; set; }
+        public int CounterpartyId { get; set; }
+        public DateTime Date { get; set; }
+        public string CreatedBy { get; set; }
+        // Add other fields as needed
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\CurrencyDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class CurrencyDto
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Code { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\DashboardDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class DashboardDto
+    {
+        public int TotalTransactions { get; set; }
+        public decimal TotalAmount { get; set; }
+        public int BankAccountsCount { get; set; }
+        public int SafesCount { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\DashboardDtos.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class BalanceItemDto
+    {
+        public string Type { get; set; }
+        public string Name { get; set; }
+        public int CurrencyId { get; set; }
+        public decimal Balance { get; set; }
+    }
+
+    public class CashflowItemDto
+    {
+        public DateTime Date { get; set; }
+        public decimal Inflow { get; set; }
+        public decimal Outflow { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\ImportPreviewDto.cs =====
+
+using System.Collections.Generic;
+namespace TreasuryApp.Core.DTOs
+{
+    public class ImportPreviewDto
+    {
+        public List<CreateTransactionDto> Transactions { get; set; }
+        public List<string> Errors { get; set; }
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\LoginResponse.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class LoginResponse
+    {
+        public string Token { get; set; }
+        // Add other properties as needed
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\PagedResultDto.cs =====
+
+using System.Collections.Generic;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class PagedResultDto<T>
+    {
+        public int Page { get; set; }
+        public int PageSize { get; set; }
+        public int TotalCount { get; set; }
+        public List<T> Items { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\ReportDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class ReportDto
+    {
+        public string Title { get; set; }
+        public decimal TotalAmount { get; set; }
+        public int TransactionCount { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\ReportQueryDto.cs =====
+
+using System;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class ReportQueryDto
+    {
+        public DateTime? FromDate { get; set; }
+        public DateTime? ToDate { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\SafeDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class SafeDto
+    {
+        public int SafeId { get; set; }
+        public string Name { get; set; }
+        public string Location { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\TransactionDto.cs =====
+
+using System;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class TransactionDto
+    {
+        public int TransactionId { get; set; }
+        public decimal Amount { get; set; }
+        public TransactionType Type { get; set; }
+        public TransactionStatus Status { get; set; }
+        public DateTime Date { get; set; }
+        public string Description { get; set; }
+        // Add other properties as needed
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\TransactionQueryDto.cs =====
+
+using System;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class TransactionQueryDto
+    {
+        public DateTime? FromDate { get; set; }
+        public DateTime? ToDate { get; set; }
+        public int? CurrencyId { get; set; }
+        public TransactionType? Type { get; set; }
+        public TransactionStatus? Status { get; set; }
+        public int Page { get; set; } = 1;
+        public int PageSize { get; set; } = 20;
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\UpdateBankAccountDto.cs =====
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class UpdateBankAccountDto
+    {
+        public string Name { get; set; }
+        public string Number { get; set; }
+        public string BankName { get; set; }
+        public string Currency { get; set; }
+        public decimal? InitialBalance { get; set; }
+        // Add other properties as needed
+    }
+}
+
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\DTOs\UpdateTransactionDto.cs =====
+
+using System;
+using System.ComponentModel.DataAnnotations;
+using TreasuryApp.Core.Models;
+
+namespace TreasuryApp.Core.DTOs
+{
+    public class UpdateTransactionDto
+    {
+        [Required]
+        public decimal Amount { get; set; }
+
+        [Required]
+        public TransactionType Type { get; set; }
+
+        [Required]
+        public TransactionStatus Status { get; set; }
+
+        public int? SafeId { get; set; }
+        public int? BankAccountId { get; set; }
+        public int CounterpartyId { get; set; }
+        public int CurrencyId { get; set; }
+        public DateTime Date { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\Attachment.cs =====
+
+using System;
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.Models
+{
+    /// <summary>
+    /// Represents an attachment for a transaction.
+    /// </summary>
+    public class Attachment
+    {
+        /// <summary>
+        /// Unique identifier for the attachment.
+        /// </summary>
+        [Key]
+        public int AttachmentId { get; set; }
+
+        /// <summary>
+        /// File name of the attachment.
+        /// </summary>
+        [Required]
+        [MaxLength(200)]
+        public string FileName { get; set; }
+
+        /// <summary>
+        /// File path or URL.
+        /// </summary>
+        [Required]
+        [MaxLength(500)]
+        public string FilePath { get; set; }
+
+        /// <summary>
+        /// Date the attachment was uploaded.
+        /// </summary>
+        public DateTime UploadedAt { get; set; }
+
+        /// <summary>
+        /// Transaction associated with the attachment.
+        /// </summary>
+        public int TransactionId { get; set; }
+        public Transaction Transaction { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\AuditLog.cs =====
+
+using System;
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.Models
+{
+    /// <summary>
+    /// Represents an audit log entry for entity changes.
+    /// </summary>
+    public class AuditLog
+    {
+        [Key]
+        public int AuditLogId { get; set; }
+
+        public DateTime Timestamp { get; set; }
+
+        [MaxLength(100)]
+        public string UserName { get; set; }
+
+        [MaxLength(100)]
+        public string EntityName { get; set; }
+
+        [MaxLength(20)]
+        public string Action { get; set; } // Added, Modified, Deleted
+
+        public string BeforeJson { get; set; }
+        public string AfterJson { get; set; }
+
+        public int TransactionId { get; set; }
+        public Transaction Transaction { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\BankAccount.cs =====
+
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.Models
+{
+    /// <summary>
+    /// Represents a bank account.
+    /// </summary>
+    public class BankAccount
+    {
+        /// <summary>
+        /// Unique identifier for the bank account.
+        /// </summary>
+        [Key]
+        public int BankAccountId { get; set; }
+
+        /// <summary>
+        /// Bank name.
+        /// </summary>
+        [Required]
+        [MaxLength(100)]
+        public string BankName { get; set; }
+
+        /// <summary>
+        /// Account number.
+        /// </summary>
+        [Required]
+        [MaxLength(50)]
+        public string AccountNumber { get; set; }
+
+        /// <summary>
+        /// Currency of the account.
+        /// </summary>
+        [Required]
+        public int CurrencyId { get; set; }
+        public Currency Currency { get; set; }
+
+        /// <summary>
+        /// Transactions associated with this bank account.
+        /// </summary>
+        public ICollection<Transaction> Transactions { get; set; }
+
+        /// <summary>
+        /// Balance of the bank account.
+        /// </summary>
+        public decimal Balance { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\Counterparty.cs =====
+
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.Models
+{
+    /// <summary>
+    /// Represents a counterparty in a transaction.
+    /// </summary>
+    public class Counterparty
+    {
+        /// <summary>
+        /// Unique identifier for the counterparty.
+        /// </summary>
+        [Key]
+        public int CounterpartyId { get; set; }
+
+        /// <summary>
+        /// Name of the counterparty.
+        /// </summary>
+        [Required]
+        [MaxLength(100)]
+        public string Name { get; set; }
+
+        /// <summary>
+        /// Type of the counterparty.
+        /// </summary>
+        [Required]
+        public CounterpartyType Type { get; set; }
+
+        /// <summary>
+        /// Transactions involving this counterparty.
+        /// </summary>
+        public ICollection<Transaction> Transactions { get; set; }
+    }
+
+    /// <summary>
+    /// Counterparty types.
+    /// </summary>
+    public enum CounterpartyType
+    {
+        Client,
+        Supplier,
+        Employee,
+        Beneficiary
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\Currency.cs =====
+
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.Models
+{
+    /// <summary>
+    /// Represents a currency.
+    /// </summary>
+    public class Currency
+    {
+        /// <summary>
+        /// Unique identifier for the currency.
+        /// </summary>
+        [Key]
+        public int CurrencyId { get; set; }
+
+        /// <summary>
+        /// ISO code of the currency (e.g., USD, EUR).
+        /// </summary>
+        [Required]
+        [MaxLength(3)]
+        public string Code { get; set; }
+
+        /// <summary>
+        /// Currency name.
+        /// </summary>
+        [Required]
+        [MaxLength(50)]
+        public string Name { get; set; }
+
+        /// <summary>
+        /// Symbol of the currency.
+        /// </summary>
+        [MaxLength(10)]
+        public string Symbol { get; set; }
+
+        /// <summary>
+        /// Bank accounts using this currency.
+        /// </summary>
+        public ICollection<BankAccount> BankAccounts { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\Safe.cs =====
+
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+
+namespace TreasuryApp.Core.Models
+{
+    /// <summary>
+    /// Represents a physical safe for storing cash or valuables.
+    /// </summary>
+    public class Safe
+    {
+        /// <summary>
+        /// Unique identifier for the safe.
+        /// </summary>
+        [Key]
+        public int SafeId { get; set; }
+
+        /// <summary>
+        /// Name or code of the safe.
+        /// </summary>
+        [Required]
+        [MaxLength(100)]
+        public string Name { get; set; }
+
+        /// <summary>
+        /// Location of the safe.
+        /// </summary>
+        [MaxLength(200)]
+        public string Location { get; set; }
+
+        /// <summary>
+        /// Transactions associated with this safe.
+        /// </summary>
+        public ICollection<Transaction> Transactions { get; set; }
+
+        /// <summary>
+        /// Balance amount in the safe.
+        /// </summary>
+        public decimal Balance { get; set; }
+
+        /// <summary>
+        /// Identifier for the currency used in the safe.
+        /// </summary>
+        public int CurrencyId { get; set; }
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\Transaction.cs =====
+
+using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using TreasuryApp.Core.Models;
+namespace TreasuryApp.Core.Models
+{
+    /// <summary>
+    /// Represents a financial transaction.
+    /// </summary>
+    public class Transaction
+    {
+        /// <summary>
+        /// Unique identifier for the transaction.
+        /// </summary>
+        [Key]
+        public int TransactionId { get; set; }
+
+        /// <summary>
+        /// Date of the transaction.
+        /// </summary>
+        [Required]
+        public DateTime Date { get; set; }
+
+        /// <summary>
+        /// Amount of the transaction.
+        /// </summary>
+        [Required]
+        public decimal Amount { get; set; }
+
+        /// <summary>
+        /// Type of the transaction.
+        /// </summary>
+        [Required]
+        public TransactionType Type { get; set; }
+
+        /// <summary>
+        /// Status of the transaction.
+        /// </summary>
+        [Required]
+        public TransactionStatus Status { get; set; }
+
+        /// <summary>
+        /// Safe involved in the transaction (optional).
+        /// </summary>
+        public int? SafeId { get; set; }
+        public Safe Safe { get; set; }
+
+        /// <summary>
+        /// Bank account involved in the transaction (optional).
+        /// </summary>
+        public int? BankAccountId { get; set; }
+        public BankAccount BankAccount { get; set; }
+
+        /// <summary>
+        /// Counterparty involved in the transaction.
+        /// </summary>
+        public int CounterpartyId { get; set; }
+        public Counterparty Counterparty { get; set; }
+
+        /// <summary>
+        /// Currency of the transaction.
+        /// </summary>
+        public int CurrencyId { get; set; }
+        public Currency Currency { get; set; }
+
+        /// <summary>
+        /// Attachments related to the transaction.
+        /// </summary>
+        public ICollection<Attachment> Attachments { get; set; }
+
+        /// <summary>
+        /// Audit logs for the transaction.
+        /// </summary>
+        public ICollection<AuditLog> AuditLogs { get; set; }
+
+        /// <summary>
+        /// Description of the transaction.
+        /// </summary>
+        public string Description { get; set; }
+    }
+
+    /// <summary>
+    /// Transaction types.
+    /// </summary>
+    public enum TransactionType
+    {
+        Receipt,
+        Payment,
+        Transfer
+    }
+
+    /// <summary>
+    /// Transaction status.
+    /// </summary>
+    public enum TransactionStatus
+    {
+        Pending,
+        Approved,
+        Rejected
+    }
+}
+
+// =======================================
+
+
+// ===== File: TreasuryApp.Core\Models\TransactionEnums.cs =====
+
+namespace TreasuryApp.Core.Models
+{
+    // Duplicate enums removed. Use the definitions in Transaction.cs only.
+}
+
+
+// =======================================
+
+

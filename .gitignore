@@ -1,0 +1,25 @@
+# .gitignore for .NET, VS Code, and User Secrets
+
+# Build results
+bin/
+obj/
+out/
+
+# VS Code settings
+.vscode/
+
+# User secrets
+**/secrets.json
+**/appsettings.*.json.user
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+
+# Others
+*.user
+*.suo
+*.DS_Store
+*.log
+*.vs/

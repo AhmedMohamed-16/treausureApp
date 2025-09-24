@@ -1,0 +1,31 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="TreasuryApp.Client.Views.ImportView">
+    <StackPanel Margin="20">
+        <TextBlock Text="Import Transactions" FontWeight="Bold" FontSize="18" Margin="0,0,0,10"/>
+        <Button Content="Select File" Command="{Binding SelectFileCommand}" Margin="0,0,0,10"/>
+        <TextBlock Text="{Binding SelectedFileName}" Margin="0,0,0,10"/>
+        <Button Content="Upload &amp; Preview" Command="{Binding UploadCommand}" IsEnabled="{Binding SelectedFileName, Converter={StaticResource StringNotEmptyConverter}}"/>
+        <TextBlock Text="Preview" FontWeight="Bold" FontSize="16" Margin="0,20,0,10"/>
+        <ItemsControl Items="{Binding PreviewTransactions}">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding Description}" Width="200"/>
+                        <TextBlock Text="{Binding Amount}" Width="100"/>
+                        <!-- Add more fields as needed -->
+                    </StackPanel>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        <TextBlock Text="Errors" FontWeight="Bold" FontSize="16" Margin="0,20,0,10"/>
+        <ItemsControl Items="{Binding PreviewErrors}">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}" Foreground="Red"/>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        <Button Content="Confirm Import" Command="{Binding ConfirmImportCommand}" IsEnabled="{Binding CanConfirmImport}" Margin="0,20,0,0"/>
+    </StackPanel>
+</UserControl>

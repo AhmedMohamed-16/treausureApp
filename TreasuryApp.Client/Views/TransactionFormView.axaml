@@ -1,0 +1,35 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="TreasuryApp.Client.Views.TransactionFormView">
+  <StackPanel Margin="24" Spacing="12">
+    <TextBlock Text="New Transaction" FontSize="22" FontWeight="Bold" Margin="0,0,0,8"/>
+    <DatePicker SelectedDate="{Binding Date, Mode=TwoWay}" />
+    <ComboBox Items="{Binding TransactionTypes}" SelectedItem="{Binding Type, Mode=TwoWay}" />
+    <TextBox Watermark="Amount" Text="{Binding Amount, Mode=TwoWay}" />
+    <ComboBox Items="{Binding Currencies}" SelectedItem="{Binding Currency, Mode=TwoWay}" />
+    <ComboBox Items="{Binding Accounts}" SelectedItem="{Binding FromAccount, Mode=TwoWay}" Watermark="From Account" />
+    <ComboBox Items="{Binding Accounts}" SelectedItem="{Binding ToAccount, Mode=TwoWay}" Watermark="To Account"
+              IsVisible="{Binding IsTransfer}" />
+    <ComboBox Items="{Binding Counterparties}" SelectedItem="{Binding Counterparty, Mode=TwoWay}" />
+    <TextBox Watermark="Description" Text="{Binding Description, Mode=TwoWay}" />
+    <StackPanel Orientation="Horizontal" Spacing="8">
+      <Button Content="Add Attachment" Command="{Binding PickAttachmentCommand}" />
+      <Border Background="#EEE" Padding="8" AllowDrop="True" Drop="AttachmentDrop">
+        <TextBlock Text="Drag files here" />
+      </Border>
+    </StackPanel>
+    <ItemsControl Items="{Binding Attachments}">
+      <ItemsControl.ItemTemplate>
+        <DataTemplate>
+          <StackPanel Orientation="Horizontal" Spacing="4">
+            <Image Source="{Binding Thumbnail}" Width="32" Height="32"/>
+            <TextBlock Text="{Binding FileName}" />
+          </StackPanel>
+        </DataTemplate>
+      </ItemsControl.ItemTemplate>
+    </ItemsControl>
+    <Button Content="Submit" Command="{Binding SubmitCommand}" IsEnabled="{Binding CanSubmit}" />
+    <TextBlock Text="{Binding ResultMessage}" Foreground="Green" />
+    <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" />
+  </StackPanel>
+</UserControl>

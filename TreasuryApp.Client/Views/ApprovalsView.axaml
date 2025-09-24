@@ -1,0 +1,46 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="TreasuryApp.Client.Views.ApprovalsView">
+  <StackPanel Margin="24" Spacing="12">
+    <TextBlock Text="Pending Approvals" FontSize="22" FontWeight="Bold" Margin="0,0,0,8"/>
+    <DataGrid Items="{Binding PendingItems}" SelectionMode="Extended"
+              SelectedItems="{Binding SelectedItems, Mode=TwoWay}" AutoGenerateColumns="False" Height="250"
+              SelectionChanged="OnSelectionChanged">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="Date" Binding="{Binding Date}" Width="*"/>
+        <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="*"/>
+        <DataGridTextColumn Header="Amount" Binding="{Binding Amount}" Width="*"/>
+        <DataGridTextColumn Header="Counterparty" Binding="{Binding Counterparty}" Width="*"/>
+      </DataGrid.Columns>
+    </DataGrid>
+    <StackPanel Orientation="Horizontal" Spacing="8">
+      <Button Content="Approve Selected" Command="{Binding BulkApproveCommand}" IsEnabled="{Binding CanBulkAction}" />
+      <Button Content="Reject Selected" Command="{Binding BulkRejectCommand}" IsEnabled="{Binding CanBulkAction}" />
+    </StackPanel>
+    <Border IsVisible="{Binding IsDetailOpen}" Background="#EEE" Padding="16" CornerRadius="8">
+      <StackPanel>
+        <TextBlock Text="Approval Detail" FontWeight="Bold" FontSize="18"/>
+        <TextBlock Text="{Binding DetailItem.Description}" Margin="0,8,0,0"/>
+        <TextBlock Text="Attachments:" FontWeight="Bold" Margin="0,8,0,0"/>
+        <ItemsControl Items="{Binding DetailItem.Attachments}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <StackPanel Orientation="Horizontal" Spacing="4">
+                <Image Source="{Binding Thumbnail}" Width="32" Height="32"/>
+                <TextBlock Text="{Binding FileName}" />
+              </StackPanel>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        <TextBox Watermark="Comment" Text="{Binding ApprovalComment, Mode=TwoWay}" Margin="0,8,0,0"/>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <Button Content="Approve" Command="{Binding ApproveDetailCommand}" />
+          <Button Content="Reject" Command="{Binding RejectDetailCommand}" />
+          <Button Content="Close" Command="{Binding CloseDetailCommand}" />
+        </StackPanel>
+        <TextBlock Text="{Binding DetailResultMessage}" Foreground="Green" />
+        <TextBlock Text="{Binding DetailErrorMessage}" Foreground="Red" />
+      </StackPanel>
+    </Border>
+  </StackPanel>
+</UserControl>
